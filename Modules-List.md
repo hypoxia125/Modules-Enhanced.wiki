@@ -22,7 +22,7 @@ Changes/forces synchronized groups' flashlights. Can force add a flashlight clas
 Keeps units on position until they enter combat. Can add an optional delay to the movement after entering combat.
 | Trigger Activated | Sync Multiple Entities | Sync Entity Type | Editor Tab |
 | :-----: | :-----: | :-----: | :-----: |
-| No | Yes | Group Leaders | Modules Enhanced |
+| No | Yes | Group Leader(s) | Modules Enhanced |
 
 ### Paradrop Vehicle/Crate
 Paradrops a vehicle or crate at customized height. If vehicle, crew can be customized
