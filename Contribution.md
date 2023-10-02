@@ -18,3 +18,7 @@
 ### SQF
 
 - camelCase + snake_case: myVariableNameHere_01
+
+### Pull Requests
+
+Pull Requests must be used with the `develop` branch. Any attempts to PR to main will be denied.
