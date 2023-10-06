@@ -12,6 +12,24 @@ Deletes the respawn that is created by the vanilla "Respawn Position" module.
 | :-----: | :-----: | :-----: | :-----: |
 | Yes | Yes | Module(s) | Multiplayer |
 
+### Effect - Fire
+Recreation of BI's "Fire" module. Allows for real-time viewing of effect in 3DEN.
+| Trigger Activated | Sync Multiple Entities | Sync Entity Type | Editor Tab |
+| :-----: | :-----: | :-----: | :-----: |
+| Optional | N/A | N/A | Modules Enhanced |
+
+### Effect - Smoke
+Recreation of BI's "Smoke" module. Allows for real-time viewing of effect in 3DEN.
+| Trigger Activated | Sync Multiple Entities | Sync Entity Type | Editor Tab |
+| :-----: | :-----: | :-----: | :-----: |
+| Optional | N/A | N/A | Modules Enhanced |
+
+### Effect - Lightpoint
+Creates a customizable lightpoint/lightcone that allows for real-time viewing of lightpoint in 3DEN.
+| Trigger Activated | Sync Multiple Entities | Sync Entity Type | Editor Tab |
+| :-----: | :-----: | :-----: | :-----: |
+| Optional | N/A | N/A | Modules Enhanced |
+
 ### Enable/Disable Gun Lights
 Changes/forces synchronized groups' flashlights. Can force add a flashlight classname if desired.
 | Trigger Activated | Sync Multiple Entities | Sync Entity Type | Editor Tab |
