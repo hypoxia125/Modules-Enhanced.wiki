@@ -13,7 +13,7 @@ Default: 0
 
 ## Sync
 ### Accepted Objects
-- Unit
+- Unit(s)
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/MoveOnCombat-Sync.png)
 

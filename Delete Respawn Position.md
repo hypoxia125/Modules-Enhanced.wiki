@@ -9,7 +9,7 @@ None
 ## Sync
 ### Accepted Objects
 - Trigger (Required)
-- Module - "ModuleRespawnPosition_F"
+- Module(s) - "ModuleRespawnPosition_F"
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/DeleteRespawnPosition-Sync.png)
 
