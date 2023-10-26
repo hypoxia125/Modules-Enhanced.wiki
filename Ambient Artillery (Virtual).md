@@ -21,7 +21,7 @@ Default: 6
 ### Salvo Interval
 <em>The interval (seconds) between salvos.</em>
 
-Accepts: Positive Integers >= 0
+Accepts: Positive Float >= 0
 
 Default: 10
 
