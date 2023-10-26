@@ -7,15 +7,15 @@ Deletes the respawn that is created by the vanilla "Respawn Position" module.
 None
 
 ## Sync
-#### Accepted Objects:
+### Accepted Objects:
 - Trigger
 - Module - "ModuleRespawnPosition_F"
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/DeleteRespawnPosition-Sync.png)
 
 ## Trigger Effects
-#### Activation
+### Activation
 Activation of the synced trigger will activate the module, deleting all synchronized "ModuleRespawnPosition_F" module data, effectively removing the respawn.
 
-#### Deactivation
+### Deactivation
 None
