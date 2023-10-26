@@ -4,6 +4,7 @@
 
 ## Modules List
 - [[Ambient Artillery (Virtual)]]
+- [[Create Minefield]]
 - [[Delete Respawn Position]]
 - [[Effect - Fire]]
 - [[Effect - Lightpoint]]
@@ -11,6 +12,7 @@
 - [[Enable Disable Gun Lights]]
 - [[Move On Combat]]
 - [[Paradrop Vehicle Crate]]
+- [[Register Teleporter]]
 - [[Speed Limiter]]
 - [[Trap Inventory]]
 - [[Vehicle Mine Jammer]]
