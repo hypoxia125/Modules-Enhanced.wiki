@@ -1,9 +1,9 @@
 # Ambient Artillery (Virtual)
 
-## Module Description:
+## Module Description
 Creates ambient artillery at the given location without the use of entities. Can be enabled or disabled by a single repeatable trigger, or by deletion of the module.
 
-## Module Arguments:
+## Module Arguments
 ### Shell Type
 <em>The classname of a CfgAmmo shell class.</em>
 

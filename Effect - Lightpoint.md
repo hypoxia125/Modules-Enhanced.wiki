@@ -1,9 +1,9 @@
 # Effect - Lightpoint
 
-## Module Description:
+## Module Description
 Create a lightpoint and/or lightcone at the module position. This module functions in 3DEN allowing creators to see the lightpoint in real-time. Direction, Position, Pitch, Yaw, and Roll all affect the lightpoint. Delete the lightpoint by deleting the module object.
 
-## Module Arguments:
+## Module Arguments
 ### Use Lightpoint
 <em>Creates a lightpoint.</em>
 

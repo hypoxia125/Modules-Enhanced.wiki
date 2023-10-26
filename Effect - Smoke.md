@@ -1,9 +1,9 @@
 # Effect - Smoke
 
-## Module Description:
+## Module Description
 An updated version of Bohemia's "Smoke" module. It now functions in the 3DEN editor allowing creators to preview the particles in real-time. Delete the module object mid mission to destroy the emitter.
 
-## Module Arguments:
+## Module Arguments
 ### Color Red|Green|Blue
 <em>The RGB color values for the fire particles.</em>
 
@@ -68,7 +68,7 @@ Accepts: Non-Negative Float
 Default: 1
 
 ## Sync
-### Accepted Objects:
+### Accepted Objects
 - Trigger
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectSmoke-Sync.png)

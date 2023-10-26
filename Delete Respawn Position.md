@@ -1,13 +1,13 @@
 # Delete Respawn Position
 
-## Module Description:
+## Module Description
 Deletes the respawn that is created by the vanilla "Respawn Position" module.
 
-## Module Arguments:
+## Module Arguments
 None
 
 ## Sync
-### Accepted Objects:
+### Accepted Objects
 - Trigger
 - Module - "ModuleRespawnPosition_F"
 
