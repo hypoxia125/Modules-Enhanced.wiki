@@ -11,7 +11,7 @@ None
 - Trigger
 - Module - "ModuleRespawnPosition_F"
 
-![](img\DeleteRespawnPosition-Sync.png)
+![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/DeleteRespawnPosition-Sync.png)
 
 ## Trigger Effects
 #### Activation
