@@ -7,44 +7,44 @@ Creates ambient artillery at the given location without the use of entities. Can
 ### Shell Type
 <em>The classname of a CfgAmmo shell class.</em>
 
-Accepts: CfgAmmo Classname (Without "")
+Accepts: <font color="darkorange">CfgAmmo Classname (Without "")</font>
 
-Default: Sh_82mm_AMOS
+Default: <font color="lightgreen">Sh_82mm_AMOS</font>
 
 ### Salvo Size
 <em>The number of shots per salvo.</em>
 
-Accepts: Whole Positive Integers > 0
+Accepts: <font color="darkorange">Whole Positive Integers > 0</font>
 
-Default: 6
+Default: <font color="lightgreen">6</font>
 
 ### Salvo Interval
 <em>The interval (seconds) between salvos.</em>
 
-Accepts: Positive Integers >= 0
+Accepts: <font color="darkorange">Positive Integers >= 0</font>
 
-Default: 10
+Default: <font color="lightgreen">10</font>
 
 ### Salvo Time Variation
 <em>The random amount (0 to value) to add to the salvo interval.</em>
 
-Accepts: Positive Float >= 0
+Accepts: <font color="darkorange">Positive Float >= 0</font>
 
-Default: 5
+Default: <font color="lightgreen">5</font>
 
 ### Shot Interval
 <em>The time between salvos.</em>
 
-Accepts: Positive Float >= 0
+Accepts: <font color="darkorange">Positive Float >= 0</font>
 
-Default: 1
+Default: <font color="lightgreen">1</font>
 
 ### Shot Time Variation
 <em>The random amount (0 to value) to add to the shot interval.</em>
 
-Accepts: Positive Float >= 0
+Accepts: <font color="darkorange">Positive Float >= 0</font>
 
-Default: 1
+Default: <font color="lightgreen">1</font>
 
 ## Sync
 ### Accepted Objects
