@@ -50,7 +50,7 @@ Default: 1
 #### Accepted Objects
 - Trigger
 
-![Example](img\AmbientArtillery-Sync.png)
+![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/AmbientArtillery-Sync.png)
 
 ## Trigger Effects
 #### Activation
