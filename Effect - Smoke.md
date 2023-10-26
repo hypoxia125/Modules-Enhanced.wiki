@@ -69,7 +69,7 @@ Default: 1
 
 ## Sync
 ### Accepted Objects
-- Trigger
+- Trigger (Optional)
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectSmoke-Sync.png)
 

@@ -39,7 +39,7 @@ Default: 150
 
 ## Sync
 ### Accepted Objects
-- Trigger
+- Trigger (Required)
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/ParadropVehicleCrate-Sync.png)
 

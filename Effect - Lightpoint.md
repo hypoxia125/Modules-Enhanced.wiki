@@ -89,7 +89,7 @@ Default: [120,30,1]
 
 ## Sync
 ### Accepted Objects
-- Trigger
+- Trigger (Optional)
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectLightpoint-Sync.png)
 

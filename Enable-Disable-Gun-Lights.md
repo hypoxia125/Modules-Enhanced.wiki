@@ -23,7 +23,7 @@ Default: acc_flashlight
 
 ## Sync
 ### Accepted Objects
-- Trigger
+- Trigger (Optional)
 - Unit
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EnableDisableGunLights-Sync.png)
