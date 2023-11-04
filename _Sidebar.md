@@ -10,6 +10,7 @@
 - [[Effect - Lightpoint]]
 - [[Effect - Smoke]]
 - [[Enable Disable Gun Lights]]
+- [[Lightning Storm]]
 - [[Move On Combat]]
 - [[Paradrop Vehicle Crate]]
 - [[Register Teleporter]]
