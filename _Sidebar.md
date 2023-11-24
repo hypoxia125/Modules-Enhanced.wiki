@@ -5,6 +5,7 @@
 ## Modules List
 - [[Ambient Artillery (Virtual)]]
 - [[Create Minefield]]
+- [[Communication Jammer]]
 - [[Delete Respawn Position]]
 - [[Effect - Fire]]
 - [[Effect - Lightpoint]]
