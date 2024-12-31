@@ -1,38 +1,56 @@
+<link rel="stylesheet" href="style.css">
+
 # Create Minefield
 
-## Module Description
-Creates a minefield at the given location. Preview generated in 3DEN to represent the mine density. It <em>does not</em> tell you where the mines will be placed on mission start.
+## **Module Description**
+Creates a minefield at the specified location. A preview is generated in **3DEN** to represent the mine density. It *does not* indicate the exact placement of mines at mission start.
 
-## Module Arguments
-### Placed By
-<em>The team that has ownership of the mines created.</em>
+---
 
-Default: UNKNOWN
+## **Module Arguments**
 
-### Mine Classes
-<em>Array of mine classnames that will be evenly distributed throughout the minefield.</em>
+### **Placed By**
+- **Description:**  
+  The team that has ownership of the created mines.  
+- **Default:**  
+  `UNKNOWN`
 
-Accepts: Array of Strings
+---
 
-Default: ["APERSMine"]
+### **Mine Classes**
+- **Description:**  
+  Array of mine class names evenly distributed throughout the minefield.  
+- **Accepts:**  
+  Array of Strings  
+- **Default:**  
+  `["APERSMine"]`
 
-### Mine Density
-<em>Density of the mines.</em>
+---
 
-<em>Mines / 100 meters^2</em>
+### **Mine Density**
+- **Description:**  
+  Density of the mines, measured in **mines per 100 square meters**.  
+- **Accepts:**  
+  Positive Float  
+- **Default:**  
+  `10`
 
-Accepts: Positive Float
+---
 
-Default: 10
+### **Mark On Map For**
+- **Description:**  
+  The sides that can view the minefield area on the map.  
+- **Default:**  
+  `None`
 
-### Mark On Map For
-<em>The sides that can see the minefield area.</em>
+---
 
-Default: None
+## **Sync**
 
-## Sync
-### Accepted Objects
-None
+### **Accepted Objects**
+- **None**
 
-## Trigger Effects
-Not compatible with triggers
+---
+
+## **Trigger Effects**
+- **Not compatible with triggers.**

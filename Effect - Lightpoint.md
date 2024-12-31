@@ -1,101 +1,151 @@
+<link rel="stylesheet" href="style.css">
+
 # Effect - Lightpoint
 
-## Module Description
-Create a lightpoint and/or lightcone at the module position. This module functions in 3DEN allowing creators to see the lightpoint in real-time. Direction, Position, Pitch, Yaw, and Roll all affect the lightpoint. Delete the lightpoint by deleting the module object.
+## **Module Description**
+Creates a **lightpoint** and/or **lightcone** at the module position.  
+This module supports **3DEN editor previews**, allowing creators to see the lightpoint in real-time.  
 
-## Module Arguments
-### Use Lightpoint
-<em>Creates a lightpoint.</em>
+- **Lightpoint Direction, Position, Pitch, Yaw, and Roll** affect the lightpoint’s appearance and behavior.  
+- **Deletion:** Remove the lightpoint by deleting the module object.
 
-Default: True
+---
 
-### Lightpoint Color
-<em>Color of the light emitting from the lightpoint itself.</em>
+## **Module Arguments**
 
-Accepts: Array [R,G,B] - Values: 0-1
+### **Use Lightpoint**
+- **Description:**  
+  Creates a **lightpoint**.  
+- **Default:**  
+  `True`
 
-Default: [1,1,1]
+---
 
-### Lightpoint Ambient Color
-<em>Color of the light around the lightpoint.</em>
+### **Lightpoint Color R|G|B**
+- **Description:**  
+  Sets the color of each channel emitted from the lightpoint.  
+- **Default:**  
+  `1`
 
-Accepts: Array [R,G,B] - Values: 0-1
+---
 
-Default: [1,1,1]
+### **Lightpoint Ambient Color R|G|B**
+- **Description:**  
+  Sets the color of each channel emitted surrounding the lightpoint.  
+- **Default:**  
+  `1`
 
-### Lightpoint Intensity
-<em>Overall brightness of the lightpoint.</em>
+---
 
-Accepts: Positive Float
+### **Lightpoint Intensity**
+- **Description:**  
+  Controls the overall brightness of the lightpoint.  
+- **Accepts:**  
+  `Float`  
+- **Default:**  
+  `500`
 
-Default: 500
+---
 
-### Show During Daylight
-<em>Sets if light can be seen during the day. This only works for the light itself, not the flare.</em>
+### **Show During Daylight**
+- **Description:**  
+  Determines if the lightpoint is visible during daylight. *(Note: Only affects the light, not the flare.)*  
+- **Default:**  
+  `True`
 
-Default: True
+---
 
-### Use Flare
-<em>Allows the lightpoint to use a flare. A flare is a bright center and appears similar to a star.</em>
+### **Use Flare**
+- **Description:**  
+  Enables a **flare effect**, which appears as a bright center similar to a star.  
+- **Default:**  
+  `True`
 
-Default: True
+---
 
-### Flare Size
-<em>The size of the flare (meters)</em>
+### **Flare Size**
+- **Description:**  
+  Sets the size of the flare (in meters).  
+- **Accepts:**  
+  `Float`  
+- **Default:**  
+  `0.5`
 
-Accepts: Positive Float
+---
 
-Default: 0.5
+### **Flare Max Distance**
+- **Description:**  
+  Controls the render distance of the flare. *(Limited by view distance.)*  
+- **Accepts:**  
+  `Float`  
+- **Default:**  
+  `250`
 
-### Flare Max Distance
-<em>Render distance of the flare. Limited to view distance.</em>
+---
 
-Accepts: Positive Float
+### **Use Lightcone**
+- **Description:**  
+  Creates a **lightcone**.  
+- **Default:**  
+  `False`
 
-Default: 250
+---
 
-### Use Lightcone
-<em>Creates a lightcone.</em>
+### **Lightcone Color R|G|B**
+- **Description:**  
+  Sets the color of each channel emitted by the lightcone.  
+- **Default:**  
+  `1`
 
-Default: False
+---
 
-### Lightcone Color
-<em>Color emitted from the lightcone itself.</em>
+### **Lightcone Ambient Color R|G|B**
+- **Description:**  
+  Sets the color of each channel emitted surrounding the lightcone.  
+- **Default:**  
+  `1`
 
-Accepts: Array [R,G,B] - Values: 0-1
+---
 
-Default: [1,1,1]
+### **Lightcone Intensity**
+- **Description:**  
+  Controls the overall brightness of the lightcone.  
+- **Accepts:**  
+  `Float`  
+- **Default:**  
+  `1000`
 
-### Lightcone Ambient Color
-<em>Color of the ambient light around the lightcone.</em>
+---
 
-Accepts: Array [R,G,B] - Values: 0-1
+### **Lightcone Outer Angle**
+- **Description:**  
+  The degrees of the outer edges from the center.
 
-Default: [1,1,1]
+### **Lightcone Inner Angle**
+- **Description:**  
+  The degrees of the inner edges from the center.
 
-### Lightcone Intensity
-<em>Overall brightness of the lightcone.</em>
+### **Lightcone Fade Coef**
+- **Description:**  
+  How much the lightcone fades per a distance.
 
-Accepts: Positive Float
+---
 
-Default: 1000
+## **Sync**
 
-### Lightcone Params
-<em>Sets the lightcone params.</em>
+### **Accepted Objects**
+- **Trigger** *(Optional)*  
 
-Accepts: Array of Numbers [outerAngle, innerAngle, fadeCoef]
+![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectLightpoint-Sync.png)
 
-Default: [120,30,1]
+---
 
-## Sync
-### Accepted Objects
-- Trigger (Optional)
+## **Trigger Effects**
 
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectLightpoint-Sync.png)
+### **Activated**
+- Activating the synced trigger creates the **lightpoint**.
 
-## Trigger Effects
-### Activated
-Activating the synced trigger creates the lightpoint.
+---
 
-### Deactivated
-None
+### **Deactivated**
+- **None**
