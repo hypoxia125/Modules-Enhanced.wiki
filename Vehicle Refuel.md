@@ -1,28 +1,48 @@
-# Vehicle Refuel
+<link rel="stylesheet" href="style.css">
 
-## Module Description
-Refuels synchronized vehicles once, or on a repeatable timer.
+# **Vehicle Refuel**
 
-## Module Arguments
-### Time Delay
-<em>Delay before the next refuel instance</em>
+## **Module Description**
+Refuels synchronized vehicles on a repeatable timer.
 
-Accepts:
-- Positive Float
-- 0 to disable
+## **Module Arguments**
 
-Default: 0
+### **Time Delay**
+- **Description:**  
+  Delay before the next refuel instance.
+- **Default:**  
+  `5 min`
 
-## Sync
-### Accepted Objects
-- Trigger (Optional)
-- Vehicle(s)
+---
+
+### **Refuel Tickets**
+- **Description:**
+  How many times this module will refuel the vehicles.
+- **Accepts:**  
+  `Float`
+- **Default:**  
+  `1`
+
+---
+
+### **Refuel Immedicate When Triggered**
+- **Description:**  
+  When this module is triggered, it will immediately refuel the vehicle rather than waiting for the delay. Will then continue with delay if refuel count allows.
+- **Default:**  
+  `False`
+
+## **Sync**
+
+### **Accepted Objects**
+- **Trigger** *(Optional)*
+- **Vehicle(s)**
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/VehicleRefuel-Sync.png)
 
-## Trigger Effects
-### Activated
-Activating the synced trigger will refuel the synced vehicles as well as start the repeatable timer.
+## **Trigger Effects**
 
-### Deactivated
-None
+### **Activated**
+- Activating the synced trigger will start the repeatable timer.
+
+### **Deactivated**
+- None

@@ -5,8 +5,6 @@
 ## **Module Description**
 Creates a minefield at the specified location. A preview is generated in **3DEN** to represent the mine density. It *does not* indicate the exact placement of mines at mission start.
 
----
-
 ## **Module Arguments**
 
 ### **Placed By**
@@ -19,19 +17,17 @@ Creates a minefield at the specified location. A preview is generated in **3DEN*
 
 ### **Mine Classes**
 - **Description:**  
-  Array of mine class names evenly distributed throughout the minefield.  
+  Array of mine class names evenly distributed throughout the minefield. Add additional classes of same time to increase weighted selection.  
 - **Accepts:**  
-  Array of Strings  
+  `CfgAmmo` mine classname
 - **Default:**  
-  `["APERSMine"]`
+  `APERSMine`
 
 ---
 
 ### **Mine Density**
 - **Description:**  
   Density of the mines, measured in **mines per 100 square meters**.  
-- **Accepts:**  
-  Positive Float  
 - **Default:**  
   `10`
 
@@ -43,14 +39,10 @@ Creates a minefield at the specified location. A preview is generated in **3DEN*
 - **Default:**  
   `None`
 
----
-
 ## **Sync**
 
 ### **Accepted Objects**
 - **None**
-
----
 
 ## **Trigger Effects**
 - **Not compatible with triggers.**

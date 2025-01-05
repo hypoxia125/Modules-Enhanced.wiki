@@ -1,51 +1,67 @@
-# Paradrop Vehicle/Crate
+<link rel="stylesheet" href="style.css">
 
-## Module Description
+# **Paradrop Vehicle/Crate**
+
+## **Module Description**
 Paradrops a vehicle or crate to the module location. Code can be passed to the created vehicle/crate and/or crew after creation for inventory/crew customization.
 
-## Module Arguments
-### Vehicle/Crate Classname
-<em>The CfgVehicles classname of a crate or vehicle.</em>
+## **Module Arguments**
 
-Accepts: CfgVehicle Classname (without "")
+### **Vehicle/Crate Classname**
+- **Description:**  
+  The `CfgVehicles` classname of a crate or vehicle.
+- **Accepts:**  
+  `CfgVehicles` classname
+- **Default:**  
+  `B_supplyCrate_F`
 
-Default: B_supplyCrate_F
+---
 
-### Create Crew
-<em>Creates a vehicle crew if the object created is a vehicle.</em>
+### **Create Crew**
+- **Description:**  
+  Creates a vehicle crew if the object created is a vehicle.
+- **Default:**  
+  `True`
 
-Default: True
+---
 
-### Crew Side
-<em>The side of the crew created.</em>
+### **Crew Side**
+- **Description:**  
+  The side of the crew created.
+- **Default:**  
+  `BLUFOR`
 
-Default: BLUFOR
+---
 
-### Paradrop Height
-<em>The height (ATL) where the object will be dropped from.</em>
+### **Paradrop Height**
+- **Description:**  
+  The height (ATL) that the object will be dropped from.
+- **Accepts:**  
+  `Float`
+- **Default:**  
+  `200`
 
-Accepts:
-- Positive Float
-- -1 to drop from module height
+---
 
-Default: 200
+### **Parachute Deployment Height**
+- **Description:**  
+  The height (ATL) that the parachute will be deployed. Cannot be greater than `Paradrop Height`.
+- **Accepts:**  
+  `Float`
+- **Default:**  
+  `150`
 
-### Parachute Deployment Height
-<em>The height (ATL) where the parachute will be deployed. Cannot be greater than "Paradrop Height".</em>
+## **Sync**
 
-Accepts: Positive Float < "Paradrop Height"
-
-Default: 150
-
-## Sync
 ### Accepted Objects
-- Trigger (Required)
+- **Trigger** *(Required)*
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/ParadropVehicleCrate-Sync.png)
 
-## Trigger Effects
-### Activated
-Activating the synced trigger spawns the create/vehicle and begins the paradrop process.
+## **Trigger Effects**
 
-### Deactivated
-None
+### **Activated**
+- Activating the synced trigger spawns the create/vehicle and begins the paradrop process.
+
+### **Deactivated**
+- None

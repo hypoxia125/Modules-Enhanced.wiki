@@ -1,46 +1,59 @@
-# Register Teleporter
+<link rel="stylesheet" href="style.css">
 
-## Module Description
+# **Register Teleporter**
+
+## **Module Description**
 Registers the synchronized object to the teleporter pool. Activates the teleporter system if it has not been activated yet.
 
-## Module Arguments
-### Name
-<em>Display name of the teleporter in the teleporter menu. If a duplicate is found, it will adjust the name adding a suffix number. If no name is provided, the grid of the object will be used as the name.</em>
+## **Module Arguments**
 
-Accepts: Text
+### **Name**
+- **Description:**  
+  Display name of the teleporter in the teleporter menu. If a duplicate is found, it will adjust the name, adding a suffix number. If no name is provided, the grid of the object will be used instead.
+- **Accepts:**  
+  `String`
+- **Default:**  
+  `nil`
 
-Default:
+---
 
-### Side
-<em>Side that the teleporter will be registered to.</em>
+### **Side**
+- **Description:**  
+  Side that the teleporter will be registered to.
+- **Default:**  
+  `BLUFOR`
 
-Default: Blufor
+---
 
-### Bi-Directional
-<em>Determines if the teleporter can be traveled back through. If uni-directional, then you cannot enter the teleporter menu from the object once traveled.</em>
+### **Bi-Directional**
+- **Description:**  
+  Determines if the teleporter can be traveled back through. if uni-directional, then you cannot enter the teleporter menu from the object once traveled.
+- **Default:**  
+  `True`
 
-Default: True
+---
 
-### Travel Time
-<em>The travel time it takes for the player to reach the destination.</em>
+### **Travel Time**
+- **Description:**  
+  The travel time it takes for the player to reach the destination. A `-1` value will calculate the travel time based on distance.
+- **Accepts:**  
+  `Float`
+- **Default:**  
+  `-1`
 
-Accepts:
-- Non-Negative Float
-- -1 to allow module to decide based on distance
+## **Sync**
 
-Default: -1
-
-## Sync
-### Accepted Objects
-- Trigger (Optional)
-- Static Object
-- Vehicle
+### **Accepted Objects**
+- **Trigger** *(Optional)*
+- **Static Object**
+- **Vehicle**
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/RegisterTeleporter-Sync.png)
 
-## Trigger Effects
-### Activated
-Activating the synced trigger will register the object to the teleport system, allowing it to be traveled to.
+## **Trigger Effects**
 
-### Deactivated
-None
+### **Activated**
+- Activating the synced trigger will register the object to the teleport system, allowing it to be traveled to.
+
+### **Deactivated**
+- None

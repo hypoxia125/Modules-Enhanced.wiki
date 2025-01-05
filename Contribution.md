@@ -30,8 +30,3 @@
   - Example: `myVariableNameHere_01`
 
 ---
-
-### **Pull Requests**
-- **Branching Rules:**  
-  - All **Pull Requests** must target the `develop` branch.  
-  - Any attempts to PR to the `main` branch will be **denied**.

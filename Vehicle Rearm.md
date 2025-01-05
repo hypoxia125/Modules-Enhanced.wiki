@@ -1,28 +1,48 @@
-# Vehicle Rearm
+<link rel="stylesheet" href="style.css">
 
-## Module Description
-Rearms synchronized vehicles once, or on a repeatable timer.
+# **Vehicle Rearm**
 
-## Module Arguments
-### Time Delay
-<em>Delay before the next rearm instance</em>
+## **Module Description**
+Rearms synchronized vehicles on a repeatable timer.
 
-Accepts:
-- Positive Float
-- 0 to disable
+## **Module Arguments**
 
-Default: 0
+### **Time Delay**
+- **Description:**  
+  Delay before the next rearm instance.
+- **Default:**  
+  `5 min`
 
-## Sync
-### Accepted Objects
-- Trigger (Optional)
-- Vehicle(s)
+---
+
+### **Rearm Tickets**
+- **Description:**
+  How many times this module will rearm the vehicles.
+- **Accepts:**  
+  `Float`
+- **Default:**  
+  `1`
+
+---
+
+### **Rearm Immedicate When Triggered**
+- **Description:**  
+  When this module is triggered, it will immediately rearm the vehicle rather than waiting for the delay. Will then continue with delay if rearm count allows.
+- **Default:**  
+  `False`
+
+## **Sync**
+
+### **Accepted Objects**
+- **Trigger** *(Optional)*
+- **Vehicle(s)**
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/VehicleRearm-Sync.png)
 
-## Trigger Effects
-### Activated
-Activating the synced trigger will rearm the synced vehicles as well as start the repeatable timer.
+## **Trigger Effects**
 
-### Deactivated
-None
+### **Activated**
+- Activating the synced trigger will start the repeatable timer.
+
+### **Deactivated**
+- None

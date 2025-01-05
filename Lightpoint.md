@@ -4,12 +4,7 @@
 
 ## **Module Description**
 Creates a **lightpoint** and/or **lightcone** at the module position.  
-This module supports **3DEN editor previews**, allowing creators to see the lightpoint in real-time.  
-
-- **Lightpoint Direction, Position, Pitch, Yaw, and Roll** affect the lightpoint’s appearance and behavior.  
-- **Deletion:** Remove the lightpoint by deleting the module object.
-
----
+This module supports **3DEN editor previews**, allowing creators to see the lightpoint in real-time. Deleting the module object mid-mission destroys the emitter.
 
 ## **Module Arguments**
 
@@ -120,16 +115,22 @@ This module supports **3DEN editor previews**, allowing creators to see the ligh
 ### **Lightcone Outer Angle**
 - **Description:**  
   The degrees of the outer edges from the center.
+- **Default:**  
+  `120`
 
 ### **Lightcone Inner Angle**
 - **Description:**  
   The degrees of the inner edges from the center.
+- **Default:**  
+  `30`
 
 ### **Lightcone Fade Coef**
 - **Description:**  
   How much the lightcone fades per a distance.
-
----
+- **Accepts**  
+  `Float`
+- **Default:**  
+  `1`
 
 ## **Sync**
 
@@ -137,8 +138,6 @@ This module supports **3DEN editor previews**, allowing creators to see the ligh
 - **Trigger** *(Optional)*  
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectLightpoint-Sync.png)
-
----
 
 ## **Trigger Effects**
 

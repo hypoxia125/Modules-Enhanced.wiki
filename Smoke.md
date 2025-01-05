@@ -4,12 +4,15 @@
 
 ## **Module Description**
 An updated version of Bohemia's **"Smoke"** module.  
-- Supports **3DEN editor previews**, allowing creators to preview particles in real-time.  
-- **Deletion:** Removing the module object mid-mission destroys the emitter.
-
----
+This module supports **3DEN editor previews**, allowing creators to see the smoke in real-time. Deleting the module object mid-mission destroys the emitter.
 
 ## **Module Arguments**
+
+### **Smoke Class**
+- **Description:**  
+  Sets the base class of the smoke particle effect. Use this for preconfigured smoke classes.  
+- **Default:**  
+  `Default`
 
 ### **Color R|G|B**
 - **Description:**  
@@ -97,16 +100,12 @@ An updated version of Bohemia's **"Smoke"** module.
 - **Default:**  
   `1`
 
----
-
 ## **Sync**
 
 ### **Accepted Objects**
 - **Trigger** *(Optional)*  
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectSmoke-Sync.png)
-
----
 
 ## **Trigger Effects**
 

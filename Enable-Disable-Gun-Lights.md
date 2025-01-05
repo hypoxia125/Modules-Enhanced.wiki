@@ -1,36 +1,48 @@
+<link rel="stylesheet" href="style.css">
+
 # Enable/Disable Gun Lights
 
-## Module Description
+## **Module Description**
 Changes the flashlight On/Off state of the unit's group. Affects player units as well.
 
-## Module Arguments
-### State
-<em>The state of the gun lights</em>
+## **Module Arguments**
 
-Default: Auto
+### **State**
+- **Description:**  
+  The state of the gun lights. Auto allows the AI to decide for themselves (default behaviour).
+- **Default:**  
+  `Auto`
 
-### Add Attachment
-<em> This will force removal of the primary weapon's pointer device and add the provided attachment in "Force Add Flashlight".</em>
+---
 
-Default: False
+### **Add Attachment**
+- **Description:**  
+  This will force removal of the primary weapon's pointer device and add the provided attachment in `Force Add Flashlight`.
+- **Default:**  
+  `False`
 
-### Force Add Flashlight
-<em>The CfgWeapons class of a flashlight to add.</em>
+---
 
-Accepts: CfgWeapons classname (without "")
+### **Force Add Flashlight**
+- **Description:**  
+  `CfgWeapons` classname of the flashlight to add.
+- **Default:**  
+  `acc_flashlight`
 
-Default: acc_flashlight
+## **Sync**
 
-## Sync
-### Accepted Objects
-- Trigger (Optional)
-- Unit(s)
+### **Accepted Objects**
+- **Trigger** *(Optional)*
+- **Unit(s)**
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EnableDisableGunLights-Sync.png)
 
-## Trigger Effects
-### Activated
-Activation of the synced trigger will activate the module causing all of the group's lights to change state.
+## **Trigger Effects**
 
-### Deactivated
-None
+### **Activated**
+- Activation of the synced trigger will activate the module causing all of the group's lights to change state.
+
+---
+
+### **Deactivated**
+- **None**

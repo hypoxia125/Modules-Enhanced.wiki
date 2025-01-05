@@ -5,12 +5,9 @@
 ## **Module Description**
 Deletes the respawn created by the vanilla **"Respawn Position"** module.
 
----
-
 ## **Module Arguments**
 - **None**
 
----
 
 ## **Sync**
 
@@ -19,8 +16,6 @@ Deletes the respawn created by the vanilla **"Respawn Position"** module.
 - **Module(s)** - `"ModuleRespawnPosition_F"`
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/DeleteRespawnPosition-Sync.png)
-
----
 
 ## **Trigger Effects**
 

@@ -5,8 +5,6 @@
 ## Module Description
 This module creates ambient artillery at a specified location without requiring entities. It can be toggled on or off using a repeatable trigger or by deleting the module.
 
----
-
 ## Module Arguments
 
 ### **Shell Type**
@@ -23,7 +21,7 @@ This module creates ambient artillery at a specified location without requiring 
 - **Description:**  
   Number of shots per salvo.  
 - **Accepts:**  
-  Integer  
+  `Integer`  
 - **Default:**  
   `6`
 
@@ -33,7 +31,7 @@ This module creates ambient artillery at a specified location without requiring 
 - **Description:**  
   The time interval (in seconds) between salvos.  
 - **Accepts:**  
-  Float  
+  `Float` 
 - **Default:**  
   `10`
 
@@ -43,7 +41,7 @@ This module creates ambient artillery at a specified location without requiring 
 - **Description:**  
   A random value (ranging from `0` to the specified amount) added to the salvo interval.  
 - **Accepts:**  
-  Float  
+  `Float`  
 - **Default:**  
   `5`
 
@@ -53,7 +51,7 @@ This module creates ambient artillery at a specified location without requiring 
 - **Description:**  
   The time between salvos.
 - **Accepts:**  
-  Float
+  `Float`
 - **Default:**  
   `1`
 
@@ -63,11 +61,9 @@ This module creates ambient artillery at a specified location without requiring 
 - **Description:**  
   A random value (ranging from `0` to the specified amount) added to the shot interval.  
 - **Accepts:**  
-  Positive Float `>= 0`  
+  `Float`  
 - **Default:**  
   `1`
-
----
 
 ## Sync
 
@@ -75,8 +71,6 @@ This module creates ambient artillery at a specified location without requiring 
 - **Trigger** *(Optional)*  
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/AmbientArtillery-Sync.png)
-
----
 
 ## Trigger Effects
 

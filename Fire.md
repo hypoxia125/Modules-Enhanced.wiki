@@ -5,16 +5,12 @@
 ## **Module Description**
 An updated version of Bohemia's **"Fire"** module. This version supports **3DEN editor** previews, allowing creators to view particles in real-time. Deleting the module object mid-mission destroys the emitter.
 
----
-
 ## **Module Arguments**
 
 ### **Color R|G|B**
 - **Description:**  
   The RGB color values for the fire particles.  
   <em>Note: This is based on a default fire orange color. There is not much blue in that color, so having a pure blue channel will probably not give you a blue color.</em>
-- **Accepts:**  
-  `Float`
 - **Default:**  
   `0.5`
 
@@ -86,8 +82,6 @@ An updated version of Bohemia's **"Fire"** module. This version supports **3DEN 
 ### **Particle Orientation**
 - **Description:**  
   The direction of particle orientation.  
-- **Accepts:**  
-  `Float`  
 - **Default:**  
   `0`
 
@@ -99,8 +93,6 @@ An updated version of Bohemia's **"Fire"** module. This version supports **3DEN 
 - **Trigger** *(Optional)*  
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectFire-Sync.png)
-
----
 
 ## **Trigger Effects**
 

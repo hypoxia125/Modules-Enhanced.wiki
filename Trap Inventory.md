@@ -1,40 +1,52 @@
-# Trap Inventory
+<link rel="stylesheet" href="style.css">
 
-## Module Description
+# **Trap Inventory**
+
+## **Module Description**
 Traps inventories to have an explosive surprise. Can be used mainly on crates, though there has been success on vehicles and unit inventories, though not officially supported currently.
 
-## Module Arguments
-### Explosive Type
-<em>Classname of CfgAmmo explosive. If using a grenade, the grenade fuse will have to burn before explosion (not instant).</em>
+## **Module Arguments**
 
-Accepts: CfgAmmo classname (without "")
+### **Explosive Type**
+- **Description:**  
+  Class name of `CfgAmmo` explosive. If using a grenade, the grenade fuse will have to burn before explosion.
+- **Accepts:**  
+  `CfgAmmo` classname
+- **Default:**  
+  `GrenadeHand`
 
-Default: GrenadeHand
+---
 
-### Explode Chance
-<em>The chance (0 to 1) that the trap will explode when opening.</em>
+### **Explode Chance**
+- **Description:**  
+  The chance that the trap will explode when opening.
+- **Default:**  
+  `25%`
 
-Accepts: Positive Float (0 to 1)
+---
 
-Default: 0.5
+### **Can Disable**
+- **Description** 
+  Allows the trap to be disabled.
+- **Default:**  
+  `Disabled`
 
-### Can Disable
-<em>Allows the trap to be disabled.</em>
+---
 
-Default: Disabled
+### **Persist After Opening**
+- **Description:**  
+  Does not remove the trap upon a successful opening of the inventory. Does not apply to disabled inventories.
+- **Default:**  
+  `False`
 
-### Persist After Opening
-<em>Does not remove the trap upon a successful opening of the inventory. Does not apply to disabled inventories.</em>
+## **Sync**
 
-Default: False
-
-## Sync
-### Accepted Objects
-- Crate(s)
-- Vehicle(s)
-- Units(s)
+### **Accepted Objects**
+- **Crate(s)**
+- **Vehicle(s)**
+- **Units(s)**
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/TrapInventory-Sync.png)
 
-## Trigger Effects
-Not compatible with triggers.
+## **Trigger Effects**
+- Not compatible with triggers.

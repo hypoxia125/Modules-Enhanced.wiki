@@ -1,38 +1,49 @@
-# Lightning Storm
+<link rel="stylesheet" href="style.css">
 
-## Module Description
+# **Lightning Storm**
+
+## **Module Description**
 Creates a lightning storm at the given location. Frequency, randomness, and area damage radius can be configured. Can be enabled or disabled by a single repeatable trigger, or by deletion of the module.
 
-## Module Arguments
-### Time Between Strikes
-<em>The time in seconds between lightning strikes.</em>
+## **Module Arguments**
 
-Accepts: Positive Float
+### **Time Between Strikes**
+- **Description:**  
+  The time in seconds between lightning strikes.
+- **Accepts:**  
+  `Float`
+- **Default:**  
+  `5`
 
-Default: 0.25
+---
 
-### Strike Randomness
-<em>The amount of time in seconds from 0 to value to add to the "Time Between Strikes"</em>
+### **Strike Randomness**
+- **Description:**  
+  Specifies the percentage of randomness applied to the base interval between strikes. The interval will vary within a range calculated as +-X% of the base interval. For example, if the base interval is 30 seconds and randomness is 20%, the strike interval will vary between 24 and 36 seconds. Use this parameter to simulate unpredictability in strike timing.
+- **Default:**  
+  `100%`
 
-Accepts: Non-Negative Float
+---
 
-Default: 0.5
+### **Damage Area**
+- **Description:**  
+  The radius (meters) around each strike to vaporize objects.
+- **Default:**  
+  `15`
 
-### Damage Area
-<em>The radius (meters) around the strike that will be erased from existance by Zeus himself.</em>
+## **Sync**
 
-Accepts: Non-Negative Float
-
-Default: 15
-
-## Sync
-### Accepted Objects
-- Trigger (Optional)
+### **Accepted Objects**
+- **Trigger** *(Optional)*
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/LightningStorm-Sync.png)
 
-## Trigger Effects
-### Activation
-Activation of the synced trigger (or lack of one) activates the module. Lightning will begin to reign down from the heavens until either the module is deleted or the trigger deactivates.
-### Deactivation
-Stops the lightning storm.
+## **Trigger Effects**
+
+### **Activation**
+- Activation of the synced trigger (or lack of one) activates the module. Lightning will begin to reign down from the heavens until either the module is deleted or the trigger deactivates.
+
+---
+
+### **Deactivation**
+- Stops the lightning storm.
