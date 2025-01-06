@@ -4,6 +4,7 @@
 
 ## Modules List
 - [[Ambient Artillery (Virtual)]]
+- [[Anti-Troll]]
 - [[Change Flag]]
 - [[Create Minefield]]
 - [[Create Paradrop Troop Transport]]
