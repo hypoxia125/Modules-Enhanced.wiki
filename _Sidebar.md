@@ -11,6 +11,7 @@
 - [[Delete Respawn Position]]
 - [[Enable Disable Gun Lights]]
 - [[Fire]]
+- [[Infantry Spawner]]
 - [[Lightning Storm]]
 - [[Lightpoint]]
 - [[Move On Combat]]
