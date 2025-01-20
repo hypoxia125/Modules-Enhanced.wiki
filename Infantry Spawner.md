@@ -88,6 +88,8 @@ Creates a spawner that spawns infantry classes provided by the user at regular i
 - **Trigger** *(Optional)*
 - **Spawner Waypoint Module (MEH_ModuleSpawnerWaypoint)** *(Optional)*
 
+![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/InfantrySpawner-Sync.png)
+
 ## **Trigger Effects**
 
 ### **Activation**
