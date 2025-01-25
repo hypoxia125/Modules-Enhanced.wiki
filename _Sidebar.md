@@ -6,6 +6,7 @@
 - [[Ambient Artillery (Virtual)]]
 - [[Anti-Troll]]
 - [[Change Flag]]
+- [[Communication Jammer]]
 - [[Create Minefield]]
 - [[Create Paradrop Troop Transport]]
 - [[Delete Respawn Position]]
