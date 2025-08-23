@@ -13,7 +13,7 @@ This module removes baked in location text on the map.
 - **Accepts:**  
   `Array of Strings`
 - **Default:**  
-  ["NameCity","NameCityCapital","NameLocal","NameVillage"]
+  `["NameCity","NameCityCapital","NameLocal","NameVillage"]`
 
 ## Sync
 
