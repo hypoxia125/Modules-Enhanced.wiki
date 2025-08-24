@@ -1,4 +1,3 @@
-
 # Earthquake Damage Area
 
 ## Module Description

@@ -1,4 +1,3 @@
-
 # Earthquake Epicenter
 
 ## Module Description
