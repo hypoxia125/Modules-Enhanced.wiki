@@ -1,66 +1,65 @@
-<link rel="stylesheet" href="style.css">
+# Anti-Troll
 
-# **Anti-Troll**
-
-## **Module Description**
+## Module Description
 
 Enables teamkill/teamdamage punishment.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
+```
+isGlobal = 0;
+isTriggerActivated = 0;
+isDisposable = 1;
+is3DEN = 1;
+```
 
-### **Affected Side**
-- **Description:**  
+## Module Arguments
+
+### Affected Side
+- Description:  
   Sets the following fules for the selected side.
-- **Default:**  
+- Default:  
   `BLUFOR`
 
----
-
-### **Teamkill Threshold**
-- **Description:**  
+### Teamkill Threshold
+- Description:  
   Number of teamkills needed for punishment.
-- **Accepts:**  
+- Accepts:  
   `Integer`
-- **Default:**  
+- Default:  
   `1`
 
----
-
-### **Teamkill Punish Type**
-- **Description:**  
+### Teamkill Punish Type
+- Description:  
   Type of punishment for teamkillers
   - Suicide - Kills the instigator
   - Lightning Bolt - Kills the instigator with a strike from the heavens.
   - Throw - Launches the instigator towards the facing direction. Most likely will kill them when they land.
   - Launch - Straps the instigator to a missile and launches them into the air, exploding into an incredible sight.
-- **Default:**  
+- Default:  
   `Suicide`
 
----
-
-### **Team Damage Threshold**
-- **Description:**  
+### Team Damage Threshold
+- Description:  
   Number of team hits needed for punishment.
-- **Accepts:**  
+- Accepts:  
   `Integer`
-- **Default:**  
+- Default:  
   `10`
-
----
-### **Team Damage Punish Type**
-- **Description:**  
+### Team Damage Punish Type
+- Description:  
   Type of punishment for teamkillers
   - Suicide - Kills the instigator
   - Lightning Bolt - Kills the instigator with a strike from the heavens.
   - Throw - Launches the instigator towards the facing direction. Most likely will kill them when they land.
   - Launch - Straps the instigator to a missile and launches them into the air, exploding into an incredible sight.
-- **Default:**  
+- Default:  
   `Suicide`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Vehicle(s)**
+### Accepted Objects
+- Vehicle(s)
 
-## **Trigger Effects**
+## Trigger Effects
 - Not compatible with triggers.

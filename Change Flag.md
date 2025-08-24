@@ -1,54 +1,61 @@
-<link rel="stylesheet" href="style.css">
+# Change Flag
 
-# **Change Flag**
-
-## **Module Description**
+## Module Description
 Changes the flag or flag texture when activated.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
+```
+isGlobal = 0;
+isTriggerActivated = 1;
+isDisposable = 0;
+is3DEN = 1;
+```
 
-### **Mode**
-- **Description:**  
+## Module Arguments
+
+### Mode
+- Description:  
   Changes if the flag should be fully replaced, or texture changed only.
-- **Default:**  
+- Default:  
   `Replace Flag Texture`
 
 ---
 
-### **New Flag**
-- **Description:**  
+### New Flag
+- Description:  
   Flag to replace current flag with.
-- **Default:**  
+- Default:  
   `MEH - Modules Enhanced`
 
 ---
 
-### **Custom Texture Path**
-- **Description:**  
+### Custom Texture Path
+- Description:  
   Path to custom texture.
-- **Accepts:** 
+- Accepts: 
   `String`
-- **Default:**  
+- Default:  
   `\z\meh\addons\common\data\textures\flags\flag_MEH_co.paa`
 
 ---
 
-### Retain Variable Name**
-- **Description:**  
+### Retain Variable Name
+- Description:  
   Retains variable name upon changing flags. Keeps user variable defined in Object:Init.VariableName in flag's attributes.
-- **Default:**  
+- Default:  
   `True`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Trigger** *(Optional)*
-- **Flags(s)**
+### Accepted Objects
+- Trigger *(Optional)*
+- Flags(s)
 
-## **Trigger Effects**
+## Trigger Effects
 
-### **Activated**
+### Activated
 - Activating the synced trigger will change the flag.
 
-### **Deactivated**
+### Deactivated
 - None

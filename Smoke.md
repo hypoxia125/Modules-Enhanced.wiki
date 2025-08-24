@@ -1,118 +1,126 @@
-<link rel="stylesheet" href="style.css">
-
 # Effect - Smoke
 
-## **Module Description**
-An updated version of Bohemia's **"Smoke"** module.  
-This module supports **3DEN editor previews**, allowing creators to see the smoke in real-time. Deleting the module object mid-mission destroys the emitter.
+## Module Description
+An updated version of Bohemia's "Smoke" module.  
+This module supports 3DEN editor previews, allowing creators to see the smoke in real-time. Deleting the module object mid-mission destroys the emitter.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Smoke Class**
-- **Description:**  
+```
+isGlobal = 2;
+isTriggerActivated = 1;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Smoke Class
+- Description:  
   Sets the base class of the smoke particle effect. Use this for preconfigured smoke classes.  
-- **Default:**  
+- Default:  
   `Default`
 
-### **Color R|G|B**
-- **Description:**  
+### Color R|G|B
+- Description:  
   Sets the RGB color channels for the smoke particles.  
-- **Default:**  
+- Default:  
   `0.5`
 
 ---
 
-### **Effect Size**
-- **Description:**  
+### Effect Size
+- Description:  
   Controls the size of the emitter over its lifetime.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Particle Density**
-- **Description:**  
+### Particle Density
+- Description:  
   Determines how quickly new particles are created.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `10`
 
 ---
 
-### **Particle Time**
-- **Description:**  
+### Particle Time
+- Description:  
   Sets the duration each particle lasts.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `60`
 
 ---
 
-### **Particle Size**
-- **Description:**  
+### Particle Size
+- Description:  
   Controls the size of each particle created.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Particle Expansion**
-- **Description:**  
+### Particle Expansion
+- Description:  
   Defines how much the particle expands outward from the center during its lifetime.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Particle Speed**
-- **Description:**  
+### Particle Speed
+- Description:  
   Determines the speed at which particles rise.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Particle Lifting**
-- **Description:**  
+### Particle Lifting
+- Description:  
   Specifies how much lift is applied to each particle.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Wind Effect**
-- **Description:**  
+### Wind Effect
+- Description:  
   Controls how much wind influences the movement of particles.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Trigger** *(Optional)*  
+### Accepted Objects
+- Trigger *(Optional)*  
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectSmoke-Sync.png)
 
-## **Trigger Effects**
+## Trigger Effects
 
-### **Activated**
+### Activated
 - Activating the synced trigger enables the module and creates the particle emitter.
 
 ---
 
-### **Deactivated**
-- **None**
+### Deactivated
+- None

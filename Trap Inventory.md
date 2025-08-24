@@ -1,52 +1,60 @@
-<link rel="stylesheet" href="style.css">
+# Trap Inventory
 
-# **Trap Inventory**
-
-## **Module Description**
+## Module Description
 Traps inventories to have an explosive surprise. Can be used mainly on crates, though there has been success on vehicles and unit inventories, though not officially supported currently.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Explosive Type**
-- **Description:**  
+```
+isGlobal = 0;
+isTriggerActivated = 0;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Explosive Type
+- Description:  
   Class name of `CfgAmmo` explosive. If using a grenade, the grenade fuse will have to burn before explosion.
-- **Accepts:**  
+- Accepts:  
   `CfgAmmo` classname
-- **Default:**  
+- Default:  
   `GrenadeHand`
 
 ---
 
-### **Explode Chance**
-- **Description:**  
+### Explode Chance
+- Description:  
   The chance that the trap will explode when opening.
-- **Default:**  
+- Default:  
   `25%`
 
 ---
 
-### **Can Disable**
-- **Description** 
+### Can Disable
+- Description 
   Allows the trap to be disabled.
-- **Default:**  
+- Default:  
   `Disabled`
 
 ---
 
-### **Persist After Opening**
-- **Description:**  
+### Persist After Opening
+- Description:  
   Does not remove the trap upon a successful opening of the inventory. Does not apply to disabled inventories.
-- **Default:**  
+- Default:  
   `False`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Crate(s)**
-- **Vehicle(s)**
-- **Units(s)**
+### Accepted Objects
+- Crate(s)
+- Vehicle(s)
+- Units(s)
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/TrapInventory-Sync.png)
 
-## **Trigger Effects**
+## Trigger Effects
 - Not compatible with triggers.

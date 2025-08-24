@@ -1,41 +1,45 @@
-<link rel="stylesheet" href="style.css">
+# Create Paradrop Troop Transport
 
-# **Create Paradrop Troop Transport**
-
-## **Module Description**
+## Module Description
 
 Creates actions for paradropping for every squad leader in synchronized vehicles. Once squad leader initiates paradrop, all squad members will paradrop out of said vehicle.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Chute Open Height (AGL)**
-- **Description:**  
+```
+isGlobal = 2;
+isTriggerActivated = 0;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Chute Open Height (AGL)
+- Description:  
   Sets what height the chute opens (AGL).
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `100`
 
----
-
-### **Chute Type**
-- **Description:**
+### Chute Type
+- Description:
   Sets the type of chute used in the paradrop.
-- **Default:**  
+- Default:  
   `Steerable Parachute`
 
----
-
-### **Trailing Smoke**
-- **Description:**  
+### Trailing Smoke
+- Description:  
   Options for trailing smoke.
-- **Default:**  
+- Default:  
   `None`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Vehicle(s)**
+### Accepted Objects
+- Vehicle(s)
 
-## **Trigger Effects**
+## Trigger Effects
 - Not compatible with triggers.

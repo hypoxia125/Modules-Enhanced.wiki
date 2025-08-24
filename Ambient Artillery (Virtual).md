@@ -1,85 +1,87 @@
-<link rel="stylesheet" href="style.css">
-
 # Ambient Artillery (Virtual)
 
 ## Module Description
 This module creates ambient artillery at a specified location without requiring entities. It can be toggled on or off using a repeatable trigger or by deleting the module.
 
+## Module Properties
+See [[Module Properties]]
+```
+isGlobal = 0;
+isTriggerActivated = 1;
+isDisposable = 0;
+is3DEN = 1;
+
+canSetArea = 1;
+canSetAreaShape = 1;
+class AttributeValues {
+    size3[] = {100, 100, -1};
+    isRectangle = 0;
+};
+```
+
 ## Module Arguments
 
-### **Shell Type**
-- **Description:**  
+### Shell Type
+- Description:  
   The `CfgAmmo` class name of an explosive shell.  
-- **Accepts:**  
+- Accepts:  
   `CfgAmmo` Classname  
-- **Default:**  
+- Default:  
   `Sh_82mm_AMOS`
 
----
-
-### **Salvo Size**
-- **Description:**  
+### Salvo Size
+- Description:  
   Number of shots per salvo.  
-- **Accepts:**  
+- Accepts:  
   `Integer`  
-- **Default:**  
+- Default:  
   `6`
 
----
-
-### **Salvo Interval**
-- **Description:**  
+### Salvo Interval
+- Description:  
   The time interval (in seconds) between salvos.  
-- **Accepts:**  
+- Accepts:  
   `Float` 
-- **Default:**  
+- Default:  
   `10`
 
----
-
-### **Salvo Time Variation**
-- **Description:**  
+### Salvo Time Variation
+- Description:  
   A random value (ranging from `0` to the specified amount) added to the salvo interval.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `5`
 
----
-
 ### Shot Interval
-- **Description:**  
+- Description:  
   The time between salvos.
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `1`
 
----
-
-### **Shot Time Variation**
-- **Description:**  
+### Shot Time Variation
+- Description:  
   A random value (ranging from `0` to the specified amount) added to the shot interval.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
-## Sync
+## Object Synchronization
 
-### **Accepted Objects**
-- **Trigger** *(Optional)*  
+### Accepted Objects
+- Trigger *(Optional)*  
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/AmbientArtillery-Sync.png)
 
 ## Trigger Effects
 
-### **Activation**
+### Activation
 - Activation of the synced trigger (or absence of one) activates the module.  
 - Artillery will begin bombarding the area continuously based on the provided settings until the trigger is deactivated, or the module object is deleted.
 
----
-
-### **Deactivation**
+### Deactivation
 - Deactivation of the synced trigger stops the module.  
 - Artillery will cease firing after completing the current salvo.

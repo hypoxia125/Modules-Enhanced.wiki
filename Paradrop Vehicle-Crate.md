@@ -1,67 +1,75 @@
-<link rel="stylesheet" href="style.css">
+# Paradrop Vehicle/Crate
 
-# **Paradrop Vehicle/Crate**
-
-## **Module Description**
+## Module Description
 Paradrops a vehicle or crate to the module location. Code can be passed to the created vehicle/crate and/or crew after creation for inventory/crew customization.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Vehicle/Crate Classname**
-- **Description:**  
+```
+isGlobal = 0;
+isTriggerActivated = 1;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Vehicle/Crate Classname
+- Description:  
   The `CfgVehicles` classname of a crate or vehicle.
-- **Accepts:**  
+- Accepts:  
   `CfgVehicles` classname
-- **Default:**  
+- Default:  
   `B_supplyCrate_F`
 
 ---
 
-### **Create Crew**
-- **Description:**  
+### Create Crew
+- Description:  
   Creates a vehicle crew if the object created is a vehicle.
-- **Default:**  
+- Default:  
   `True`
 
 ---
 
-### **Crew Side**
-- **Description:**  
+### Crew Side
+- Description:  
   The side of the crew created.
-- **Default:**  
+- Default:  
   `BLUFOR`
 
 ---
 
-### **Paradrop Height**
-- **Description:**  
+### Paradrop Height
+- Description:  
   The height (ATL) that the object will be dropped from.
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `200`
 
 ---
 
-### **Parachute Deployment Height**
-- **Description:**  
+### Parachute Deployment Height
+- Description:  
   The height (ATL) that the parachute will be deployed. Cannot be greater than `Paradrop Height`.
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `150`
 
-## **Sync**
+## Object Synchronization
 
 ### Accepted Objects
-- **Trigger** *(Required)*
+- Trigger *(Required)*
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/ParadropVehicleCrate-Sync.png)
 
-## **Trigger Effects**
+## Trigger Effects
 
-### **Activated**
+### Activated
 - Activating the synced trigger spawns the create/vehicle and begins the paradrop process.
 
-### **Deactivated**
+### Deactivated
 - None

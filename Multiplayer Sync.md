@@ -1,49 +1,57 @@
-<link rel="stylesheet" href="style.css">
+# Multiplayer Sync
 
-# **Multiplayer Sync**
-
-## **Module Description**
+## Module Description
 
 Disables players until the required player count is loaded and spawned. This is so any scripted elements can be experienced by all players, no matter their load times.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Minimum Players**
-- **Description:**  
+```
+isGlobal = 2;
+isTriggerActivated = 0;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Minimum Players
+- Description:  
   Minimum players to start the game.
-- **Accepts:**  
+- Accepts:  
   `Integer`
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Timeout**
-- **Description:**  
+### Timeout
+- Description:  
   Max time to wait before starting mission.
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `30`
 
 ---
 
-### **Variable To Set**
-- **Description:**  
+### Variable To Set
+- Description:  
   The variable to set to `True` when sync is complete. Use this variable to start your mission scripts.
 
   Example:
   
   `waitUntil { missionNamespace getVariable ["MyVariable", false] };`
-- **Accepts:**  
+- Accepts:  
   `Code`
-- **Default:**  
+- Default:  
   `MEH_Modules_MPSync_SyncComplete`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Vehicle(s)**
+### Accepted Objects
+- Vehicle(s)
 
-## **Trigger Effects**
+## Trigger Effects
 - Not compatible with triggers.

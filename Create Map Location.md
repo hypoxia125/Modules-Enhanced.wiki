@@ -1,12 +1,10 @@
-<link rel="stylesheet" href="style.css">
-
 # Create Map Location
 
 ## Module Description
 This module creates a baked in terrain location to the map.
 
 ## Module Properties
-
+See [[Module Properties]]
 ```
 isGlobal = 2;
 isTriggerActivated = 0;
@@ -24,29 +22,29 @@ class AttributeValues {
 
 ## Module Arguments
 
-### **Name**
-- **Description:**  
+### Name
+- Description:  
   The name of the location you wish to add.
-- **Accepts**  
+- Accepts  
   `String`
-- **Default:**  
+- Default:  
   `"My Location"`
 
-### **Type**
-- **Description:**  
+### Type
+- Description:  
   Location Type. See: [A3 Wiki](https://community.bistudio.com/wiki/Location#Arma_3)
-- **Default:**  
+- Default:  
   `"Name"`
 
-### **Importance**
-- **Description:**  
+### Importance
+- Description:  
   Sets the importance of a location. If you don't use any scripting for location importance values (most people won't), then don't worry about this.
-- **Accepts:**  
+- Accepts:  
   `Number`
-- **Default:**  
+- Default:  
   `1`
 
-## Sync
+## Object Synchronization
 
-### **Accepted Objects**
-- **None**
+### Accepted Objects
+- None

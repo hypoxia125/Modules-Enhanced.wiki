@@ -1,40 +1,48 @@
-<link rel="stylesheet" href="style.css">
+# Vehicle Mine Jammer
 
-# **Vehicle Mine Jammer**
-
-## **Module Description**
+## Module Description
 Turns synchronized vehicles into mine jamming vehicles. Can either disable or destroy mines.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Radius**
-- **Description:**  
+```
+isGlobal = 0;
+isTriggerActivated = 1;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Radius
+- Description:  
   Radius (meters) around the vehicle where mines will be affected.
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `10`
 
 ---
 
-### **Explode On Jam**
-- **Description:**  
+### Explode On Jam
+- Description:  
   Causes mines to explode when in range of the vehicle instead of becoming disabled.
-- **Default:**  
+- Default:  
   `False`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Trigger** *(Optional)*
-- **Vehicle(s)**
+### Accepted Objects
+- Trigger *(Optional)*
+- Vehicle(s)
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/VehicleMineJammer-Sync.png)
 
-## **Trigger Effects**
+## Trigger Effects
 
-### **Activated**
+### Activated
 - Activation of the synced trigger activates the mine jamming abilities of the synced vehicles.
 
-### **Deactivated**
+### Deactivated
 - None

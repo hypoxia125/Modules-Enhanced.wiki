@@ -1,26 +1,34 @@
-<link rel="stylesheet" href="style.css">
+# Move On Combat
 
-# **Move On Combat**
-
-## **Module Description**
+## Module Description
 Instructs units to remain in their designated positions until combat initiates. Optional delay can be configured.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Movement Delay**
-- **Description:**  
+```
+isGlobal = 0;
+isTriggerActivated = 0;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Movement Delay
+- Description:  
   The delay after the group engages in combat before they start moving.
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `0`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Unit(s)**
+### Accepted Objects
+- Unit(s)
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/MoveOnCombat-Sync.png)
 
-## **Trigger Effects**
+## Trigger Effects
 - Not compatible with triggers

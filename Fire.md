@@ -1,105 +1,95 @@
-<link rel="stylesheet" href="style.css">
-
 # Effect - Fire
 
-## **Module Description**
-An updated version of Bohemia's **"Fire"** module. This version supports **3DEN editor** previews, allowing creators to view particles in real-time. Deleting the module object mid-mission destroys the emitter.
+## Module Description
+An updated version of Bohemia's "Fire" module. This version supports 3DEN editor previews, allowing creators to view particles in real-time. Deleting the module object mid-mission destroys the emitter.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Color R|G|B**
-- **Description:**  
+```
+isGlobal = 2;
+isTriggerActivated = 1;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Color R|G|B
+- Description:  
   The RGB color values for the fire particles.  
   <em>Note: This is based on a default fire orange color. There is not much blue in that color, so having a pure blue channel will probably not give you a blue color.</em>
-- **Default:**  
+- Default:  
   `0.5`
 
----
-
-### **Fire Damage**
-- **Description:**  
+### Fire Damage
+- Description:  
   Damage applied when a unit is standing in fire.  
-  - **Core Intensity:** `0.6 * Value`  
-  - **Core Distance:** `0.25 * Value`  
-  - **Damage Time:** `0.1`  
-- **Accepts:**  
+  - Core Intensity: `0.6 * Value`  
+  - Core Distance: `0.25 * Value`  
+  - Damage Time: `0.1`  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `1`
 
----
-
-### **Effect Size**
-- **Description:**  
+### Effect Size
+- Description:  
   Size of the emitter over its lifetime.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
----
-
-### **Particle Density**
-- **Description:**  
+### Particle Density
+- Description:  
   Controls how quickly new particles are created.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `25`
 
----
-
-### **Particle Time**
-- **Description:**  
+### Particle Time
+- Description:  
   The duration each particle lasts.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `0.6`
 
----
-
-### **Particle Size**
-- **Description:**  
+### Particle Size
+- Description:  
   The size of each particle created.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
----
-
-### **Particle Speed**
-- **Description:**  
+### Particle Speed
+- Description:  
   The speed at which particles rise.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1`
 
----
-
-### **Particle Orientation**
-- **Description:**  
+### Particle Orientation
+- Description:  
   The direction of particle orientation.  
-- **Default:**  
+- Default:  
   `0`
 
----
+## Object Synchronization
 
-## **Sync**
-
-### **Accepted Objects**
-- **Trigger** *(Optional)*  
+### Accepted Objects
+- Trigger *(Optional)*  
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectFire-Sync.png)
 
-## **Trigger Effects**
+## Trigger Effects
 
-### **Activation**
+### Activation
 - Activating the trigger creates the fire emitter.
 
----
-
-### **Deactivation**
-- **None**
+### Deactivation
+- None

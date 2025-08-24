@@ -1,150 +1,158 @@
-<link rel="stylesheet" href="style.css">
-
 # Effect - Lightpoint
 
-## **Module Description**
-Creates a **lightpoint** and/or **lightcone** at the module position.  
-This module supports **3DEN editor previews**, allowing creators to see the lightpoint in real-time. Deleting the module object mid-mission destroys the emitter.
+## Module Description
+Creates a lightpoint and/or lightcone at the module position.  
+This module supports 3DEN editor previews, allowing creators to see the lightpoint in real-time. Deleting the module object mid-mission destroys the emitter.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Use Lightpoint**
-- **Description:**  
-  Creates a **lightpoint**.  
-- **Default:**  
+```
+isGlobal = 2;
+isTriggerActivated = 1;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Use Lightpoint
+- Description:  
+  Creates a lightpoint.  
+- Default:  
   `True`
 
 ---
 
-### **Lightpoint Color R|G|B**
-- **Description:**  
+### Lightpoint Color R|G|B
+- Description:  
   Sets the color of each channel emitted from the lightpoint.  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Lightpoint Ambient Color R|G|B**
-- **Description:**  
+### Lightpoint Ambient Color R|G|B
+- Description:  
   Sets the color of each channel emitted surrounding the lightpoint.  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Lightpoint Intensity**
-- **Description:**  
+### Lightpoint Intensity
+- Description:  
   Controls the overall brightness of the lightpoint.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `500`
 
 ---
 
-### **Show During Daylight**
-- **Description:**  
+### Show During Daylight
+- Description:  
   Determines if the lightpoint is visible during daylight. *(Note: Only affects the light, not the flare.)*  
-- **Default:**  
+- Default:  
   `True`
 
 ---
 
-### **Use Flare**
-- **Description:**  
-  Enables a **flare effect**, which appears as a bright center similar to a star.  
-- **Default:**  
+### Use Flare
+- Description:  
+  Enables a flare effect, which appears as a bright center similar to a star.  
+- Default:  
   `True`
 
 ---
 
-### **Flare Size**
-- **Description:**  
+### Flare Size
+- Description:  
   Sets the size of the flare (in meters).  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `0.5`
 
 ---
 
-### **Flare Max Distance**
-- **Description:**  
+### Flare Max Distance
+- Description:  
   Controls the render distance of the flare. *(Limited by view distance.)*  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `250`
 
 ---
 
-### **Use Lightcone**
-- **Description:**  
-  Creates a **lightcone**.  
-- **Default:**  
+### Use Lightcone
+- Description:  
+  Creates a lightcone.  
+- Default:  
   `False`
 
 ---
 
-### **Lightcone Color R|G|B**
-- **Description:**  
+### Lightcone Color R|G|B
+- Description:  
   Sets the color of each channel emitted by the lightcone.  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Lightcone Ambient Color R|G|B**
-- **Description:**  
+### Lightcone Ambient Color R|G|B
+- Description:  
   Sets the color of each channel emitted surrounding the lightcone.  
-- **Default:**  
+- Default:  
   `1`
 
 ---
 
-### **Lightcone Intensity**
-- **Description:**  
+### Lightcone Intensity
+- Description:  
   Controls the overall brightness of the lightcone.  
-- **Accepts:**  
+- Accepts:  
   `Float`  
-- **Default:**  
+- Default:  
   `1000`
 
 ---
 
-### **Lightcone Outer Angle**
-- **Description:**  
+### Lightcone Outer Angle
+- Description:  
   The degrees of the outer edges from the center.
-- **Default:**  
+- Default:  
   `120`
 
-### **Lightcone Inner Angle**
-- **Description:**  
+### Lightcone Inner Angle
+- Description:  
   The degrees of the inner edges from the center.
-- **Default:**  
+- Default:  
   `30`
 
-### **Lightcone Fade Coef**
-- **Description:**  
+### Lightcone Fade Coef
+- Description:  
   How much the lightcone fades per a distance.
-- **Accepts**  
+- Accepts  
   `Float`
-- **Default:**  
+- Default:  
   `1`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Trigger** *(Optional)*  
+### Accepted Objects
+- Trigger *(Optional)*  
 
 ![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectLightpoint-Sync.png)
 
-## **Trigger Effects**
+## Trigger Effects
 
-### **Activated**
-- Activating the synced trigger creates the **lightpoint**.
+### Activated
+- Activating the synced trigger creates the lightpoint.
 
 ---
 
-### **Deactivated**
-- **None**
+### Deactivated
+- None

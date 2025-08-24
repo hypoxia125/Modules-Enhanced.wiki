@@ -1,119 +1,130 @@
-<link rel="stylesheet" href="style.css">
-
 # Commmunication Jammer
 
-## **Module Description**
+## Module Description
 Creates a communication jammer at module location OR synchronized object. Will update its position based on this object. Can be given multiple formulas for calculating jamming strength. Stop jamming by either deleting the module, or the syncronized module object.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
+```
+isGlobal = 2;
+isTriggerActivated = 0;
+isDisposable = 1;
+is3DEN = 1;
 
-### **Jam Formula**
-- **Description:**  
+canSetArea = 1;
+canSetAreaShape = 1;
+canSetAreaHeight = 1;
+class AttributeValues {
+    size3[] = {100, 100, 100};
+    isRectangle = 0;
+};
+```
+
+## Module Arguments
+
+### Jam Formula
+- Description:  
   The formula used to calculate the jam amount. Based on distance of the player to the jammer center/object. Normalized for max radius of the module area (No ellipses - pure circles).
 
   [Test Formulas](https://www.desmos.com/calculator/rbvsooetqu)
-- **Default:**  
+- Default:  
   `LINEAR`
 
 #### Linear
-- **Formula:**  
+- Formula:  
   `_jamAmount = 1 - (_distance / _radius)`
-- **Suggested k Value:**  
+- Suggested k Value:  
   `1`
-- **Function Restrictions:**  
+- Function Restrictions:  
   `None`
 
 #### Power
-- **Formula:**  
+- Formula:  
   `_jamAmount = 1 - ((_distance / _radius) ^ _k)`
-- **Suggested k Value:**  
+- Suggested k Value:  
   `2`
-- **Function Restrictions:**  
+- Function Restrictions:  
   `k > 0`
 
 #### Exponential
-- **Formula:**  
+- Formula:  
   `_jamAmount = (e ^ (-_k * (_distance / _radius)))`
-- **Suggested k Value:**  
+- Suggested k Value:  
   `5`
-- **Function Restrictions:**  
+- Function Restrictions:  
   `k >= 0`
 
 #### Logarithmic
-- **Formula:**  
+- Formula:  
   `_jamAmount = (1 - (log(1 + (_distance / _radius)) / log(_k min 2)))`
-- **Suggested k Value:**  
+- Suggested k Value:  
   `2`
-- **Function Restrictions:**  
+- Function Restrictions:  
   `k >= 2`
 
 #### Inverse Power
-- **Formula:**  
+- Formula:  
   `_jamAmount = 1 - (1 / (1 + ((_distance / _radius) ^ _k)))`
-- **Suggested k Value:**  
+- Suggested k Value:  
   `2`
-- **Function Restrictions:**  
+- Function Restrictions:  
   `k >= 2`
 
 #### Sine Wave
-- **Formula:**  
+- Formula:  
   `_jamAmount = (cos(_k * pi * (_distance / _radius)) + 1) / 2`
-- **Suggested k Value:**  
+- Suggested k Value:  
   `1`
-- **Function Restrictions:**  
+- Function Restrictions:  
   `None`
 
 #### Sigmoid
-- **Formula:**  
+- Formula:  
   `_jamAmount = 1 / (1 + e ^ (_k * ((_distance / _radius) - 0.5)))`
-- **Suggested k Value:**  
+- Suggested k Value:  
   `10`
-- **Function Restrictions:**  
+- Function Restrictions:  
   `None`
 
----
-
-### **k Value**
-- **Description:**  
+### k Value
+- Description:  
   Modifier of the formula.
 
-  **Quadratic**: The steepness changes with k.  
-  **Exponential**: Larger k makes the drop-off faster.  
-  **Logarithmic**: k adjust how gradual the fall-off is.  
-  **Inverse**: Steeper curves for larger k. 
-  **Sine**: Frequency increases with k.   
-  **Sigmoid**: The S-Curve becomes steeper as k increases.
+  Quadratic: The steepness changes with k.  
+  Exponential: Larger k makes the drop-off faster.  
+  Logarithmic: k adjust how gradual the fall-off is.  
+  Inverse: Steeper curves for larger k. 
+  Sine: Frequency increases with k.   
+  Sigmoid: The S-Curve becomes steeper as k increases.
 
   [Test k Values](https://www.desmos.com/calculator/rbvsooetqu)
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `1`
 
-### **Visualize Radius**
-- **Description:**  
+### Visualize Radius
+- Description:  
   Shows colored spheres that indicate the strength of the jamming depending on the forumula and k value selected.
 
-  **Green**: 0-49%  
-  **Yellow**: 50-74%  
-  **Red**: 75-100% 
-- **Default:**  
+  Green: 0-49%  
+  Yellow: 50-74%  
+  Red: 75-100% 
+- Default:  
   `None`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Object**
-- **Vehicle**
-- **Unit**
-- **Trigger**
+### Accepted Objects
+- Object
+- Vehicle
+- Unit
+- Trigger
 
-## **Trigger Effects**
+## Trigger Effects
 
-### **Activation**
+### Activation
 - Activating with a trigger starts the jammer
 
----
-
-### **Deactivation**
-- **None**
+### Deactivation
+- None

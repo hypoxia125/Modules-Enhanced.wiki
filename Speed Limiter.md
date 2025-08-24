@@ -1,48 +1,56 @@
-<link rel="stylesheet" href="style.css">
+# Speed Limiter
 
-# **Speed Limiter**
-
-## **Module Description**
+## Module Description
 Limits the speeds of connected vehicles for either all players, all AI, or both.
 
-## **Module Arguments**
+## Module Properties
+See [[Module Properties]]
 
-### **Speed**
-- **Description:**  
+```
+isGlobal = 0;
+isTriggerActivated = 1;
+isDisposable = 1;
+is3DEN = 1;
+```
+
+## Module Arguments
+
+### Speed
+- Description:  
   Maximum speed that the vehicle will be limited to.
-- **Accepts:**  
+- Accepts:  
   `Float`
-- **Default:**  
+- Default:  
   `0`
 
 ---
 
-### **Affect Players**
-- **Description:**  
+### Affect Players
+- Description:  
   Causes all players to have their speeds limited while in the connected vehicles.
-- **Default:**  
+- Default:  
   `True`
 
 ---
 
-### **Affect AI**
-- **Description:**  
+### Affect AI
+- Description:  
   Causes all AI to have their speeds limited while in the connected vehicles.
-- **Default:**
+- Default:
   `True`
 
-## **Sync**
+## Object Synchronization
 
-### **Accepted Objects**
-- **Trigger** *(Optional)*
-- **Vehicle(s)**
+### Accepted Objects
+- Trigger *(Optional)*
+- Vehicle(s)
 
 ![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/SpeedLimiter-Sync.png)
 
-## **Trigger Effects**
+## Trigger Effects
 
-### **Activated**
+### Activated
 - Activating the synced trigger applies the speed limiter to all connected vehicles.
 
-### **Deactivated**
+### Deactivated
 - None
