@@ -1,57 +1,26 @@
 # Multiplayer Sync
 
-## Module Description
+**Editor class:** `MEH_ModuleMPSync`
 
-Disables players until the required player count is loaded and spawned. This is so any scripted elements can be experienced by all players, no matter their load times.
+Waits for a minimum number of players or a timeout before releasing the multiplayer start gate.
 
-## Module Properties
-See [[Module Properties]]
+## Setup
 
-```
-isGlobal = 2;
-isTriggerActivated = 0;
-isDisposable = 1;
-is3DEN = 1;
-```
+Set the minimum player count, maximum wait time and mission namespace variable to set when synchronization completes. While waiting, players are temporarily disabled and shown a waiting screen. The module does not run in single-player missions.
 
-## Module Arguments
+## Editor attributes
 
-### Minimum Players
-- Description:  
-  Minimum players to start the game.
-- Accepts:  
-  `Integer`
-- Default:  
-  `1`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Minimum Players | Minimum players to start the game. | `1` |
+| Timeout | Max time (s) to wait before starting mission. | `30` |
+| Variable To Set | Mission namespace variable set to `true` when synchronization completes. Use `waitUntil { myVariable }` to gate mission scripts. | `MEH_Modules_MPSync_SyncComplete` |
 
----
+## Module properties
 
-### Timeout
-- Description:  
-  Max time to wait before starting mission.
-- Accepts:  
-  `Float`
-- Default:  
-  `30`
+- `isGlobal = 2`
+- `isTriggerActivated = 0`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
----
-
-### Variable To Set
-- Description:  
-  The variable to set to `True` when sync is complete. Use this variable to start your mission scripts.
-
-  Example:
-  
-  `waitUntil { missionNamespace getVariable ["MyVariable", false] };`
-- Accepts:  
-  `Code`
-- Default:  
-  `MEH_Modules_MPSync_SyncComplete`
-
-## Object Synchronization
-
-### Accepted Objects
-- Vehicle(s)
-
-## Trigger Effects
-- Not compatible with triggers.
+See [[Module Properties]] for the meaning of these config flags.

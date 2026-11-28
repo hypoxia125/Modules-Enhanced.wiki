@@ -1,56 +1,28 @@
 # Vehicle Rearm
 
-## Module Description
-Rearms synchronized vehicles on a repeatable timer.
+**Editor class:** `MEH_ModuleVehicleRearm`
 
-## Module Properties
-See [[Module Properties]]
+Rearms synchronized vehicles on a configurable timer.
 
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync armed vehicles. Set delay, rearm count and whether the first rearm happens immediately.
 
-### Time Delay
-- Description:  
-  Delay before the next rearm instance.
-- Default:  
-  `5 min`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
----
+## Editor attributes
 
-### Rearm Tickets
-- Description:
-  How many times this module will rearm the vehicles.
-- Accepts:  
-  `Float`
-- Default:  
-  `1`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Time Delay | Time (seconds) between vehicle rearms. 0 to disable repeating. (Does not account for reload times) | `5*60` |
+| Rearm Tickets | How many times this module will rearm the vehicle. | `1` |
+| Rearm Immediately When Triggered | When this module is triggered, it will immediately rearm the vehicle rather than waiting for the delay. Will then continue with delay if rearm count allows. | `false` |
 
----
+## Module properties
 
-### Rearm Immedicate When Triggered
-- Description:  
-  When this module is triggered, it will immediately rearm the vehicle rather than waiting for the delay. Will then continue with delay if rearm count allows.
-- Default:  
-  `False`
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*
-- Vehicle(s)
-
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/VehicleRearm-Sync.png)
-
-## Trigger Effects
-
-### Activated
-- Activating the synced trigger will start the repeatable timer.
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

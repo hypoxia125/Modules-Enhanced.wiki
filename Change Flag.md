@@ -1,61 +1,29 @@
 # Change Flag
 
-## Module Description
-Changes the flag or flag texture when activated.
+**Editor class:** `MEH_ModuleChangeFlag`
 
-## Module Properties
-See [[Module Properties]]
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 0;
-is3DEN = 1;
-```
+Changes the flag texture or replaces the flag object.
 
-## Module Arguments
+## Setup
 
-### Mode
-- Description:  
-  Changes if the flag should be fully replaced, or texture changed only.
-- Default:  
-  `Replace Flag Texture`
+Sync to a `FlagCarrier`-derived object. Pick texture-only or replacement mode; for a custom texture, enter a valid texture path.
 
----
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### New Flag
-- Description:  
-  Flag to replace current flag with.
-- Default:  
-  `MEH - Modules Enhanced`
+## Editor attributes
 
----
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Mode | Changes if the flag should be fully replaced, or texture changed. Options: 0 = Replace Flag Texture, 1 = Replace Flag Object Entirely. | `0 (Replace Flag Texture)` |
+| New Flag | Flag to replace current flag with. | `Flag_MEH_F` |
+| Custom Texture Path | Path to custom texture. | `\z\meh\addons\common\data\textures\flags\flag_MEH_co.paa` |
+| Retain Variable Name | Retains variable name upon changing flags. Keeps user variable defined in Object:Init.VariableName in flag's attributes. | `true` |
 
-### Custom Texture Path
-- Description:  
-  Path to custom texture.
-- Accepts: 
-  `String`
-- Default:  
-  `\z\meh\addons\common\data\textures\flags\flag_MEH_co.paa`
+## Module properties
 
----
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 0`
+- `is3DEN = 1`
 
-### Retain Variable Name
-- Description:  
-  Retains variable name upon changing flags. Keeps user variable defined in Object:Init.VariableName in flag's attributes.
-- Default:  
-  `True`
-
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*
-- Flags(s)
-
-## Trigger Effects
-
-### Activated
-- Activating the synced trigger will change the flag.
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

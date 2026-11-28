@@ -1,50 +1,26 @@
 # Create Map Location
 
-## Module Description
-This module creates a baked in terrain location to the map.
+**Editor class:** `MEH_ModuleCreateMapLocation`
 
-## Module Properties
-See [[Module Properties]]
-```
-isGlobal = 2;
-isTriggerActivated = 0;
-isDisposable = 1;
-is3DEN = 1;
+Creates a terrain location with a name, type and importance.
 
-canSetArea = 1;
-canSetAreaShape = 1;
-canSetAreaHeight = 1;
-class AttributeValues {
-    size3[] = {100, 100, -1};
-    isRectangle = 0;
-};
-```
+## Setup
 
-## Module Arguments
+Resize its editor area to control the affected region. Place and size the module over the desired location; choose the label and location type. No object sync is required.
 
-### Name
-- Description:  
-  The name of the location you wish to add.
-- Accepts  
-  `String`
-- Default:  
-  `"My Location"`
+## Editor attributes
 
-### Type
-- Description:  
-  Location Type. See: [A3 Wiki](https://community.bistudio.com/wiki/Location#Arma_3)
-- Default:  
-  `"Name"`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Create Map Location | Creates a map location | `My Location` |
+| Location Type | CfgLocationType selection to use for the created location. | `11` |
+| Importance | Sets the importance value of the location | `1` |
 
-### Importance
-- Description:  
-  Sets the importance of a location. If you don't use any scripting for location importance values (most people won't), then don't worry about this.
-- Accepts:  
-  `Number`
-- Default:  
-  `1`
+## Module properties
 
-## Object Synchronization
+- `isGlobal = 2`
+- `isTriggerActivated = 0`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Accepted Objects
-- None
+See [[Module Properties]] for the meaning of these config flags.

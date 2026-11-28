@@ -1,60 +1,37 @@
 # Intro Text
 
-## Module Description
-Creates an intro typing text at bottom right of screen. Title, subtitle, and current time.
+**Editor class:** `MEH_ModuleIntroText`
 
-## Module Properties
-See [[Module Properties]]
+Displays a formatted title, subtitle and additional intro text.
 
-```
-isGlobal = 1;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Set the three text fields, font, size and color. A synchronized trigger can delay presentation.
 
-### Title
-- Description:  
-  First line in the sequence.
-- Accepts:  
-  `String`
-- Default:  
-  `"Altis"`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Title Font
-- Description:  
-  Font of the first line of the sequence. 
-- Default:  
-  `PuristaBold`
+## Editor attributes
 
-### Title Font Size
-- Description:  
-  Title font size.
-- Accepts:  
-  `Number`
-- Default:  
-  `"1"`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Title | First line in sequence | `Altis` |
+| Title Font | Font of the first line of the cinematic. | `4` |
+| Title Font Size | Size of the first line of the cinematic. | `1` |
+| Title Font Color | Color of the first line of the cinematic. | `0` |
+| Subtitle | Second line in sequence | `Pyrgos Military Base` |
+| Subtitle Font | Font of the second line of the cinematic. | `6` |
+| Subtitle Font Size | Size of the second line of the cinematic. | `0.7` |
+| Subtitle Font Color | Color of the second line of the cinematic. | `0` |
+| Additional Line | Additional line in sequence | `2 Hours Before Operation` |
+| Additional Font | Font of the third line of the cinematic. | `6` |
+| Additional Font Size | Size of the third line of the cinematic. | `0.5` |
+| Additional Font Color | Color of the third line of the cinematic. | `0` |
 
-### Title Font Color
-- Description:  
-  Color of the title font.
-- Default:  
-  `White`
+## Module properties
 
-> [!NOTE]
-> Further arguments are just repeats of these four corresponding to new lines.
+- `isGlobal = 1`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*  
-
-## Trigger Effects
-
-### Activation
-- Activation of the synced trigger (or absence of one) activates the module.
-
-### Deactivation
-- Nothing 
+See [[Module Properties]] for the meaning of these config flags.

@@ -1,34 +1,24 @@
 # Move On Combat
 
-## Module Description
-Instructs units to remain in their designated positions until combat initiates. Optional delay can be configured.
+**Editor class:** `MEH_ModuleMoveOnCombat`
 
-## Module Properties
-See [[Module Properties]]
+Changes the behavior of synchronized infantry when they enter combat.
 
-```
-isGlobal = 0;
-isTriggerActivated = 0;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync to one or more infantry units and set the delay before movement.
 
-### Movement Delay
-- Description:  
-  The delay after the group engages in combat before they start moving.
-- Accepts:  
-  `Float`
-- Default:  
-  `0`
+## Editor attributes
 
-## Object Synchronization
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Movement Delay | The delay after the group engages in combat before they start moving. | `0` |
 
-### Accepted Objects
-- Unit(s)
+## Module properties
 
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/MoveOnCombat-Sync.png)
+- `isGlobal = 0`
+- `isTriggerActivated = 0`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-## Trigger Effects
-- Not compatible with triggers
+See [[Module Properties]] for the meaning of these config flags.

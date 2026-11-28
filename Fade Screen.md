@@ -1,47 +1,28 @@
 # Fade Screen
 
-## Module Description
-Fades the screen in and out with choice of colors.
+**Editor class:** `MEH_ModuleFadeScreen`
 
-## Module Properties
-See [[Module Properties]]
+Fades a player screen to or from a chosen color.
 
-```
-isGlobal = 1;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Set fade direction, color and duration. Use a synchronized trigger to schedule the fade rather than running it on mission start.
 
-### In/Out
-- Description:  
-  Is the module going to fade in, or fade out?
-- Default:  
-  `Out`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Color
-- Description:  
-  Color of the fade.
-- Default:  
-  `Black`
+## Editor attributes
 
-### Fade Duration (s)
-- Description:  
-  How long it takes for the screen to fade.
-- Default:  
-  `1`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| In/Out | Is the module going to fade in, or fade out? Options: 0 = In, 1 = Out. | `1 (Out)` |
+| Color | Color of the fade Options: 0 = Black, 1 = White. | `0 (Black)` |
+| Fade Duration (s) | How long it takes for the screen to fade | `1` |
 
-## Object Synchronization
+## Module properties
 
-### Accepted Objects
-- Trigger *(Optional)*  
+- `isGlobal = 1`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-## Trigger Effects
-
-### Activation
-- Activation of the synced trigger (or absence of one) activates the module.
-
-### Deactivation
-- Nothing
+See [[Module Properties]] for the meaning of these config flags.

@@ -1,75 +1,31 @@
-# Paradrop Vehicle/Crate
+# Paradrop Vehicle-Crate
 
-## Module Description
-Paradrops a vehicle or crate to the module location. Code can be passed to the created vehicle/crate and/or crew after creation for inventory/crew customization.
+**Editor class:** `MEH_ModuleParadropVehicle`
 
-## Module Properties
-See [[Module Properties]]
+Spawns a vehicle or supply crate into a parachute drop.
 
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Set a valid vehicle class, crew settings and drop/parachute heights. A synchronized trigger controls when the drop begins.
 
-### Vehicle/Crate Classname
-- Description:  
-  The `CfgVehicles` classname of a crate or vehicle.
-- Accepts:  
-  `CfgVehicles` classname
-- Default:  
-  `B_supplyCrate_F`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
----
+## Editor attributes
 
-### Create Crew
-- Description:  
-  Creates a vehicle crew if the object created is a vehicle.
-- Default:  
-  `True`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Vehicle/Crate Classname | Single vehicle or crate classname. | `B_supplyCrate_F` |
+| Create Crew | Will create a vehicle crew if a vehicle classname is passed. | `true` |
+| Crew Side | Will create a vehicle crew if a vehicle classname is passed. Options: 1 = BLUFOR, 0 = OPFOR, 2 = GUER, 3 = CIVILIAN. | `1 (BLUFOR)` |
+| Paradrop Height | Height (ATL) where the object will be dropped from.  Number > Parachute Deployment Height -1 to drop from module height. | `200` |
+| Parachute Deployment Height | Height (ATL) where the parachute will be deployed.  Number > 0 | `150` |
+| Expression | Code to pass to the object after its creation in scheduled space (spawned). Passed arguments are: [0: Vehicle - Object, 1: Crew - Group] | `true` |
 
----
+## Module properties
 
-### Crew Side
-- Description:  
-  The side of the crew created.
-- Default:  
-  `BLUFOR`
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
----
-
-### Paradrop Height
-- Description:  
-  The height (ATL) that the object will be dropped from.
-- Accepts:  
-  `Float`
-- Default:  
-  `200`
-
----
-
-### Parachute Deployment Height
-- Description:  
-  The height (ATL) that the parachute will be deployed. Cannot be greater than `Paradrop Height`.
-- Accepts:  
-  `Float`
-- Default:  
-  `150`
-
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Required)*
-
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/ParadropVehicleCrate-Sync.png)
-
-## Trigger Effects
-
-### Activated
-- Activating the synced trigger spawns the create/vehicle and begins the paradrop process.
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

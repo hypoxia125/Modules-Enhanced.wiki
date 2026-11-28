@@ -1,42 +1,27 @@
 # Create Remote Target
 
-## Module Description
-This module broadcasts a synchronized object to a side's datalink. If no object is synchronized, a dummy target will be created instead.
+**Editor class:** `MEH_ModuleCreateRemoteTarget`
 
-## Module Properties
-See [[Module Properties]]
+Broadcasts a synchronized object as a remote target to a chosen side.
 
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync to a vehicle/object, or leave unsynchronized to create a logic target. Set the side and target lifetime.
 
-### Side
-- Description:  
-  Side where broadcast to datalink is sent.
-- Default:  
-  `BLUFOR`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Time
-- Description:  
-  How long the object will be broadcast on the datalink.
-- Default:  
-  `15 minutes`
+## Editor attributes
 
-## Object Synchronization
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Side | Side to share target vehicle via datalink to. Options: 0 = OPFOR, 1 = BLUFOR, 2 = INDEPENDENT, 3 = CIVILIAN. | `1 (BLUFOR)` |
+| Length Of Report | How long to share the target on the datalink. | `15*60` |
 
-### Accepted Objects
-- Trigger *(Optional)*  
-- Vehicle
+## Module properties
 
-## Trigger Effects
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Activation
-- Activation of the synced trigger (or absence of one) activates the module.
-
-### Deactivation
-- Deactivation of the synced trigger stops the module.  
+See [[Module Properties]] for the meaning of these config flags.

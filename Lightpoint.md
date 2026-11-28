@@ -1,158 +1,48 @@
-# Effect - Lightpoint
+# Lightpoint
 
-## Module Description
-Creates a lightpoint and/or lightcone at the module position.  
-This module supports 3DEN editor previews, allowing creators to see the lightpoint in real-time. Deleting the module object mid-mission destroys the emitter.
+**Editor class:** `MEH_ModuleEffectLightpoint`
 
-## Module Properties
-See [[Module Properties]]
+Creates local light, flare and optional cone effects.
 
-```
-isGlobal = 2;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Place at the light source and configure the color, intensity and which components are enabled. A trigger may delay activation.
 
-### Use Lightpoint
-- Description:  
-  Creates a lightpoint.  
-- Default:  
-  `True`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
----
+## Editor attributes
 
-### Lightpoint Color R|G|B
-- Description:  
-  Sets the color of each channel emitted from the lightpoint.  
-- Default:  
-  `1`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Use Lightpoint | Create a lightpoint with the below parameters. | `true` |
+| Lightpoint Color - Red | Red value for lightpoint color. | `1` |
+| Lightpoint Color - Green | Green value for lightpoint color. | `1` |
+| Lightpoint Color - Blue | Blue value for lightpoint color. | `1` |
+| Lightpoint Ambient Color - Red | Red value for ambient color. | `1` |
+| Lightpoint Ambient Color - Green | Green value for ambient color. | `1` |
+| Lightpoint Ambient Color - Blue | Blue value for ambient color. | `1` |
+| Lightpoint Intensity | Overall brightness of the lightpoint.  Number > 0 | `500` |
+| Show During Daylight | Sets if light can be seen during the day. Only for the light itself, not the flare. | `true` |
+| Use Flare | Enable flare at lightpoint position. | `true` |
+| Flare Size | Size in meters of the flare.  Number > 0 | `0.5` |
+| Flare Max Distance | Maximum distance in meters that the flare is rendered.  Number > 0 | `250` |
+| Use Lightcone | — | `false` |
+| Lightcone Color - Red | Red value for lightcone color. | `1` |
+| Lightcone Color - Green | Green value for lightcone color. | `1` |
+| Lightcone Color - Blue | Blue value for lightcone color. | `1` |
+| Lightcone Ambient Color - Red | Red value for ambient color. | `1` |
+| Lightcone Ambient Color - Green | Green value for ambient color. | `1` |
+| Lightcone Ambient Color - Blue | Blue value for ambient color. | `1` |
+| Lightcone Intensity | — | `1000` |
+| Lightcone Outer Angle | The degrees of the outer edges from the center. | `120` |
+| Lightcone Inner Angle | The degrees of the inner edges from the center. | `30` |
+| Lightcone Fade Coef | How much the lightcone fades per a distance. | `1` |
 
----
+## Module properties
 
-### Lightpoint Ambient Color R|G|B
-- Description:  
-  Sets the color of each channel emitted surrounding the lightpoint.  
-- Default:  
-  `1`
+- `isGlobal = 2`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
----
-
-### Lightpoint Intensity
-- Description:  
-  Controls the overall brightness of the lightpoint.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `500`
-
----
-
-### Show During Daylight
-- Description:  
-  Determines if the lightpoint is visible during daylight. *(Note: Only affects the light, not the flare.)*  
-- Default:  
-  `True`
-
----
-
-### Use Flare
-- Description:  
-  Enables a flare effect, which appears as a bright center similar to a star.  
-- Default:  
-  `True`
-
----
-
-### Flare Size
-- Description:  
-  Sets the size of the flare (in meters).  
-- Accepts:  
-  `Float`  
-- Default:  
-  `0.5`
-
----
-
-### Flare Max Distance
-- Description:  
-  Controls the render distance of the flare. *(Limited by view distance.)*  
-- Accepts:  
-  `Float`  
-- Default:  
-  `250`
-
----
-
-### Use Lightcone
-- Description:  
-  Creates a lightcone.  
-- Default:  
-  `False`
-
----
-
-### Lightcone Color R|G|B
-- Description:  
-  Sets the color of each channel emitted by the lightcone.  
-- Default:  
-  `1`
-
----
-
-### Lightcone Ambient Color R|G|B
-- Description:  
-  Sets the color of each channel emitted surrounding the lightcone.  
-- Default:  
-  `1`
-
----
-
-### Lightcone Intensity
-- Description:  
-  Controls the overall brightness of the lightcone.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1000`
-
----
-
-### Lightcone Outer Angle
-- Description:  
-  The degrees of the outer edges from the center.
-- Default:  
-  `120`
-
-### Lightcone Inner Angle
-- Description:  
-  The degrees of the inner edges from the center.
-- Default:  
-  `30`
-
-### Lightcone Fade Coef
-- Description:  
-  How much the lightcone fades per a distance.
-- Accepts  
-  `Float`
-- Default:  
-  `1`
-
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*  
-
-![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectLightpoint-Sync.png)
-
-## Trigger Effects
-
-### Activated
-- Activating the synced trigger creates the lightpoint.
-
----
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

@@ -1,35 +1,26 @@
 # Earthquake Epicenter
 
-## Module Description
-Defines an area for the connected Earthquake Epicenter module to damage buildings during the earthquake. Magnitude is based on the Richter Scale and will effect the camera shake power and frequency as well as duration of the quake.
+**Editor class:** `MEH_ModuleEarthquakeEpicenter`
 
-## Module Properties
-See [[Module Properties]]
+Creates a magnitude-based earthquake with sound and camera shake. Linked damage areas determine which buildings can be damaged.
 
-```
-isGlobal = 1;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Set magnitude and sync one or more [[Earthquake Damage Area]] modules if structural damage is desired. A synchronized trigger can delay activation.
 
-### Magnitude
-- Description:  
-  Richter Scale Magnitude | Logarithmic Scale: 1-10
-- Default:  
-  `5`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-## Object Synchronization
+## Editor attributes
 
-### Accepted Objects
-- Trigger *(Optional)*  
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Magnitude | Controls earthquake sound, camera shake and building damage on a scale from 1 to 10. | `5` |
 
-## Trigger Effects
+## Module properties
 
-### Activation
-- Activation of the synced trigger (or absence of one) activates the module.
+- `isGlobal = 1`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Deactivation
-- Nothing
+See [[Module Properties]] for the meaning of these config flags.

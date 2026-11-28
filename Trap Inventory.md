@@ -1,60 +1,27 @@
 # Trap Inventory
 
-## Module Description
-Traps inventories to have an explosive surprise. Can be used mainly on crates, though there has been success on vehicles and unit inventories, though not officially supported currently.
+**Editor class:** `MEH_ModuleTrapInventory`
 
-## Module Properties
-See [[Module Properties]]
+Arms synchronized inventories to detonate when accessed.
 
-```
-isGlobal = 0;
-isTriggerActivated = 0;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync to one or more containers. Select explosive type, chance, whether it may be disabled and whether the trap persists.
 
-### Explosive Type
-- Description:  
-  Class name of `CfgAmmo` explosive. If using a grenade, the grenade fuse will have to burn before explosion.
-- Accepts:  
-  `CfgAmmo` classname
-- Default:  
-  `GrenadeHand`
+## Editor attributes
 
----
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Explosive Type | Classname of CfgAmmo explosive. If using a grenade, the grenade fuse will have to burn before explosion (not instant). | `GrenadeHand` |
+| Explode Chance | Chance (0 to 1) that the trap will explode when opening. | `0.25` |
+| Can Disable | Allows the trap to be disabled. View tooltips of values for more information. Options: 0 = Disabled, 1 = Anyone, 2 = Require Equipment, 3 = Require Specialist. | `0 (Disabled)` |
+| Persist After Opening | — | `false` |
 
-### Explode Chance
-- Description:  
-  The chance that the trap will explode when opening.
-- Default:  
-  `25%`
+## Module properties
 
----
+- `isGlobal = 0`
+- `isTriggerActivated = 0`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Can Disable
-- Description 
-  Allows the trap to be disabled.
-- Default:  
-  `Disabled`
-
----
-
-### Persist After Opening
-- Description:  
-  Does not remove the trap upon a successful opening of the inventory. Does not apply to disabled inventories.
-- Default:  
-  `False`
-
-## Object Synchronization
-
-### Accepted Objects
-- Crate(s)
-- Vehicle(s)
-- Units(s)
-
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/TrapInventory-Sync.png)
-
-## Trigger Effects
-- Not compatible with triggers.
+See [[Module Properties]] for the meaning of these config flags.

@@ -1,56 +1,29 @@
 # Vehicle Refuel
 
-## Module Description
-Refuels synchronized vehicles on a repeatable timer.
+**Editor class:** `MEH_ModuleVehicleRefuel`
 
-## Module Properties
-See [[Module Properties]]
+Refuels synchronized vehicles on a configurable timer.
 
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync vehicles. Set delay, refill amount, refuel count and whether the first refill happens immediately.
 
-### Time Delay
-- Description:  
-  Delay before the next refuel instance.
-- Default:  
-  `5 min`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
----
+## Editor attributes
 
-### Refuel Tickets
-- Description:
-  How many times this module will refuel the vehicles.
-- Accepts:  
-  `Float`
-- Default:  
-  `1`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Time Delay | Time (seconds) between vehicle rearms. 0 to disable repeating. | `5*60` |
+| Refuel Tickets | How many times this module will refuel the vehicle. | `1` |
+| Refuel Percent | Percent to add to the current fuel of the vehicle per tick. | `1` |
+| Refuel Immediately When Triggered | When this module is triggered, it will immediately refuel the vehicle rather than waiting for the delay. Will then continue with delay if refuel count allows. You should only use this if using large time delays. | `false` |
 
----
+## Module properties
 
-### Refuel Immedicate When Triggered
-- Description:  
-  When this module is triggered, it will immediately refuel the vehicle rather than waiting for the delay. Will then continue with delay if refuel count allows.
-- Default:  
-  `False`
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*
-- Vehicle(s)
-
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/VehicleRefuel-Sync.png)
-
-## Trigger Effects
-
-### Activated
-- Activating the synced trigger will start the repeatable timer.
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

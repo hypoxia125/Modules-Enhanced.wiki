@@ -1,126 +1,38 @@
-# Effect - Smoke
+# Smoke
 
-## Module Description
-An updated version of Bohemia's "Smoke" module.  
-This module supports 3DEN editor previews, allowing creators to see the smoke in real-time. Deleting the module object mid-mission destroys the emitter.
+**Editor class:** `MEH_ModuleEffectSmoke`
 
-## Module Properties
-See [[Module Properties]]
+Creates a configurable smoke particle effect.
 
-```
-isGlobal = 2;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Place at the smoke source and tune class, color, lifetime, density, size, wind and lifting. A trigger may delay activation.
 
-### Smoke Class
-- Description:  
-  Sets the base class of the smoke particle effect. Use this for preconfigured smoke classes.  
-- Default:  
-  `Default`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Color R|G|B
-- Description:  
-  Sets the RGB color channels for the smoke particles.  
-- Default:  
-  `0.5`
+## Editor attributes
 
----
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Smoke Class | Preset smoke class to modify Options: 0 = Default, 1 = Oil - Small, 2 = Oil - Medium, 3 = Oil - Large, 4 = Wood - Small, 5 = Wood - Medium, 6 = Wood - Large. | `0 (Default)` |
+| Color - Red | Value: 0-1 | `0.5` |
+| Color - Green | Value: 0-1 | `0.5` |
+| Color - Blue | Value: 0-1 | `0.5` |
+| Color - Alpha | Value: 0-1 | `0.5` |
+| Effect Size | Size of the emitter over its lifetime.  Number > 0 | `1` |
+| Particle Density | How fast new particles are created.  Number > 0 | `10` |
+| Particle Time | The time each particle lasts.  Number > 0 | `60` |
+| Particle Size | The size of each particle created.  Number > 0 | `1` |
+| Particle Expansion | Amount each particle expands from the center. Number >= 0. | `1` |
+| Particle Speed | The speed of a particle.  Number >= 0 | `1` |
+| Particle Lifting | How much lift to give to each particle.  Number >= 0 | `1` |
+| Wind Effect | How much does wind effect the particle.  Number >= 0 | `1` |
 
-### Effect Size
-- Description:  
-  Controls the size of the emitter over its lifetime.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
+## Module properties
 
----
+- `isGlobal = 2`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Particle Density
-- Description:  
-  Determines how quickly new particles are created.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `10`
-
----
-
-### Particle Time
-- Description:  
-  Sets the duration each particle lasts.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `60`
-
----
-
-### Particle Size
-- Description:  
-  Controls the size of each particle created.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
-
----
-
-### Particle Expansion
-- Description:  
-  Defines how much the particle expands outward from the center during its lifetime.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
-
----
-
-### Particle Speed
-- Description:  
-  Determines the speed at which particles rise.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
-
----
-
-### Particle Lifting
-- Description:  
-  Specifies how much lift is applied to each particle.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
-
----
-
-### Wind Effect
-- Description:  
-  Controls how much wind influences the movement of particles.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
-
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*  
-
-![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectSmoke-Sync.png)
-
-## Trigger Effects
-
-### Activated
-- Activating the synced trigger enables the module and creates the particle emitter.
-
----
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

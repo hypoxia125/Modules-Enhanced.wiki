@@ -1,60 +1,28 @@
 # Earthquake Damage Area
 
-## Module Description
-Defines an area for the connected Earthquake Epicenter module to damage buildings during the earthquake. Damage is directly related to the magnitude of the quake. A magnitude of 3 will result in all buildings being damaged 30% while also having 30% of those buildings be completely destroyed
+**Editor class:** `MEH_ModuleEarthquakeDamageArea`
 
-## Module Properties
-See [[Module Properties]]
+Limits which nearby object categories may take earthquake damage.
 
-```
-isGlobal = 0;
-isTriggerActivated = 0;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Resize its editor area to control the affected region. Place and size this area, choose affected categories, and sync it to an [[Earthquake Epicenter]]. It is an area definition, not a standalone earthquake.
 
-### Mission Buildings
-- Description:  
-  Add user placed buildings to the list of damage/destroyed buildings in this area.
-- Default:  
-  `true`
+## Editor attributes
 
-### Terrain Buildings
-- Description:  
-  Add terrain buildings to the list of damage/destroyed buildings in this area.
-- Default:  
-  `true`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Mission Buildings | Add user placed buildings to the list of damage/destroyed buildings in this area. | `true` |
+| Terrain Buildings | Add terrain buildings to the list of damage/destroyed buildings in this area. | `true` |
+| Terrain Walls | Add terrain walls to the list of damage/destroyed buildings in this area.  **RESOURCE INTENSIVE** | `false` |
+| Terrain Trees | Add terrain trees to the list of damage/destroyed buildings in this area.  **RESOURCE INTENSIVE** | `false` |
+| Terrain Powerlines | Add terrain powerlines to the list of damage/destroyed buildings in this area. | `false` |
 
-### Terrain Walls
-- Description:  
-  Add terrain walls to the list of damage/destroyed buildings in this area.
-- Default:  
-  `false`
-> [!CAUTION]
-> This is very resource intensive!
+## Module properties
 
-### Terrain Trees
-- Description:  
-  Add terrain trees to the list of damage/destroyed buildings in this area.
-- Default:  
-  `false`
-> [!CAUTION]
-> This is very resource intensive!
+- `isGlobal = 0`
+- `isTriggerActivated = 0`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Terrain Powerlines
-- Description:  
-  Add terrain powerlines to the list of damage/destroyed buildings in this area.
-- Default:  
-  `false`
-> [!CAUTION]
-> This is very resource intensive!
-
-## Object Synchronization
-
-### Accepted Objects
-- Earthquake Epicenter
-
-## Trigger Effects
-- Not trigger compatible 
+See [[Module Properties]] for the meaning of these config flags.

@@ -1,56 +1,28 @@
 # Speed Limiter
 
-## Module Description
-Limits the speeds of connected vehicles for either all players, all AI, or both.
+**Editor class:** `MEH_ModuleSpeedLimiter`
 
-## Module Properties
-See [[Module Properties]]
+Limits speed on synchronized ground, sea or air vehicles.
 
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync to the vehicles, enter a speed limit and select whether it affects players, AI or both.
 
-### Speed
-- Description:  
-  Maximum speed that the vehicle will be limited to.
-- Accepts:  
-  `Float`
-- Default:  
-  `0`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
----
+## Editor attributes
 
-### Affect Players
-- Description:  
-  Causes all players to have their speeds limited while in the connected vehicles.
-- Default:  
-  `True`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Speed | The speed that the vehicle will be limited to. 0 to disable.  Number >= 0 | `0` |
+| Affect Players | Limits all player speeds in this vehicle. | `true` |
+| Affect AI | Limits all AI speeds in this vehicle. | `true` |
 
----
+## Module properties
 
-### Affect AI
-- Description:  
-  Causes all AI to have their speeds limited while in the connected vehicles.
-- Default:
-  `True`
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*
-- Vehicle(s)
-
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/SpeedLimiter-Sync.png)
-
-## Trigger Effects
-
-### Activated
-- Activating the synced trigger applies the speed limiter to all connected vehicles.
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

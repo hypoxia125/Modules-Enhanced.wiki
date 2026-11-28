@@ -1,58 +1,27 @@
 # Healing Area
 
-## Module Description
-Creates an area where infantry health can recover.
-> [!NOTE]
-> This is for vanilla only! Does not work with ACE.
+**Editor class:** `MEH_ModuleHealingArea`
 
-## Module Properties
-See [[Module Properties]]
+Heals qualifying units inside an editor-defined area.
 
-```
-isGlobal = 0;
-isTriggerActivated = 0;
-isDisposable = 1;
-is3DEN = 1;
+## Setup
 
-canSetArea = 1;
-canSetAreaShape = 1;
-canSetAreaHeight = 1;
-class AttributeValues {
-    size3[] = {20, 20, -1};
-    isRectangle = 0;
-};
-```
+Resize the module's area, set the healing rate, and choose whether to display map and 3D markers. The module heals infantry in the area; it does not integrate with ACE Medical.
 
-## Module Arguments
+## Editor attributes
 
-### Affected
-- Description:  
-  What types of units will be affected by this module.
-- Default:  
-  `Foot Soldiers`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Affected Units | Selects which units are healed. Currently supports foot soldiers. | `0 (Foot Soldiers)` |
+| Healing Rate | Healing percent per second. | `0.10` |
+| Show Area Marker | Show the healing area on the map. | `true` |
+| Show Area in 3D | Show the healing area's boundary in the game world. | `true` |
 
-### Rate
-- Description:  
-  Healing rate
-- Default:  
-  `0.10`
+## Module properties
 
-### Show Area Marker
-- Description:  
-  Shows a marker for the healing area on the map.
-- Default:  
-  `true`
+- `isGlobal = 0`
+- `isTriggerActivated = 0`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Show Area Marker 3D
-- Description:  
-  Shows a 3D area for the healing area in the player's interface.
-- Default:  
-  `true`
-
-## Object Synchronization
-
-### Accepted Objects
-- None
-
-## Trigger Effects
-- Not compatible with triggers
+See [[Module Properties]] for the meaning of these config flags.

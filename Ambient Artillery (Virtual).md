@@ -1,87 +1,31 @@
 # Ambient Artillery (Virtual)
 
-## Module Description
-This module creates ambient artillery at a specified location without requiring entities. It can be toggled on or off using a repeatable trigger or by deleting the module.
+**Editor class:** `MEH_ModuleAmbientArtilleryVirtual`
 
-## Module Properties
-See [[Module Properties]]
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 0;
-is3DEN = 1;
+Simulates artillery fire inside an editor-defined area without a physical gun.
 
-canSetArea = 1;
-canSetAreaShape = 1;
-class AttributeValues {
-    size3[] = {100, 100, -1};
-    isRectangle = 0;
-};
-```
+## Setup
 
-## Module Arguments
+Resize its editor area to control the affected region. Set the impact area and shell/salvo timing. Sync a repeatable trigger to start and stop the bombardment, or leave it unsynchronized to start on mission initialization.
 
-### Shell Type
-- Description:  
-  The `CfgAmmo` class name of an explosive shell.  
-- Accepts:  
-  `CfgAmmo` Classname  
-- Default:  
-  `Sh_82mm_AMOS`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Salvo Size
-- Description:  
-  Number of shots per salvo.  
-- Accepts:  
-  `Integer`  
-- Default:  
-  `6`
+## Editor attributes
 
-### Salvo Interval
-- Description:  
-  The time interval (in seconds) between salvos.  
-- Accepts:  
-  `Float` 
-- Default:  
-  `10`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Shell Type | The classname of a CfgAmmo shell class. | `Sh_82mm_AMOS` |
+| Salvo Size | The number of shots per salvo.  Whole Number > 0 | `6` |
+| Salvo Interval | Interval between salvos.  Number >= 0 | `10` |
+| Salvo Time Variation | Random amount (0 to value) to add to salvo interval.  Number >= 0 | `5` |
+| Shot Interval | The time between salvos.  Number >= 0 | `1` |
+| Shot Time Variation | Random amount (0 to value) to add to shot interval.  Number >= 0 | `1` |
 
-### Salvo Time Variation
-- Description:  
-  A random value (ranging from `0` to the specified amount) added to the salvo interval.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `5`
+## Module properties
 
-### Shot Interval
-- Description:  
-  The time between salvos.
-- Accepts:  
-  `Float`
-- Default:  
-  `1`
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 0`
+- `is3DEN = 1`
 
-### Shot Time Variation
-- Description:  
-  A random value (ranging from `0` to the specified amount) added to the shot interval.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
-
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*  
-
-![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/AmbientArtillery-Sync.png)
-
-## Trigger Effects
-
-### Activation
-- Activation of the synced trigger (or absence of one) activates the module.  
-- Artillery will begin bombarding the area continuously based on the provided settings until the trigger is deactivated, or the module object is deleted.
-
-### Deactivation
-- Deactivation of the synced trigger stops the module.  
-- Artillery will cease firing after completing the current salvo.
+See [[Module Properties]] for the meaning of these config flags.

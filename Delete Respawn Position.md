@@ -1,33 +1,24 @@
 # Delete Respawn Position
 
-## Module Description
-Deletes the respawn created by the vanilla "Respawn Position" module.
+**Editor class:** `MEH_ModuleDeleteRespawnPosition`
 
-## Module Properties
-See [[Module Properties]]
+Removes synchronized vanilla respawn positions.
 
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
-- None
+Sync to one or more `ModuleRespawnPosition_F` modules. Optionally sync a trigger to remove them later rather than at mission start.
 
-## Object Synchronization
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Accepted Objects
-- Trigger *(Required)*  
-- Module(s) - `"ModuleRespawnPosition_F"`
+## Editor attributes
 
-![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/DeleteRespawnPosition-Sync.png)
+No custom editor attributes.
 
-## Trigger Effects
+## Module properties
 
-### Activation
-- Activating the synced trigger executes the module, deleting all synchronized "ModuleRespawnPosition_F" module data, effectively removing the respawn.
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Deactivation
-- None
+See [[Module Properties]] for the meaning of these config flags.

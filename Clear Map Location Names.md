@@ -1,35 +1,24 @@
 # Clear Map Location Names
 
-## Module Description
-This module removes baked in location text on the map.
+**Editor class:** `MEH_ModuleClearMapLocationNames`
 
-## Module Properties
-See [[Module Properties]]
-```
-isGlobal = 2;
-isTriggerActivated = 0;
-isDisposable = 1;
-is3DEN = 1;
+Hides baked-in terrain location labels within the module area.
 
-canSetArea = 1;
-canSetAreaShape = 1;
-class AttributeValues {
-    size3[] = {50, 50, -1};
-    isRectangle = 0;
-};
-```
+## Setup
 
-## Module Arguments
+Resize its editor area to control the affected region. Resize the editor area and select which location types to clear. No object sync is required.
 
-### Location Types
-- Description:  
-  `Array` of location types. See: [A3 Wiki](https://community.bistudio.com/wiki/Location#Arma_3)
-- Accepts:  
-  `Array of Strings`
-- Default:  
-  `["NameCity","NameCityCapital","NameLocal","NameVillage"]`
+## Editor attributes
 
-## Object Synchronization
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Location Types | CfgLocationTypes entries to change. Leave empty to change everything. | `['NameCity','NameCityCapital','NameLocal','NameVillage']` |
 
-### Accepted Objects
-- None
+## Module properties
+
+- `isGlobal = 2`
+- `isTriggerActivated = 0`
+- `isDisposable = 1`
+- `is3DEN = 1`
+
+See [[Module Properties]] for the meaning of these config flags.

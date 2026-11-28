@@ -1,48 +1,31 @@
 # Vehicle Mine Jammer
 
-## Module Description
-Turns synchronized vehicles into mine jamming vehicles. Can either disable or destroy mines.
+**Editor class:** `MEH_ModuleVehicleMineJammer`
 
-## Module Properties
-See [[Module Properties]]
+Protects synchronized vehicles against nearby mines.
 
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync to one or more vehicles. Set the detection radius and whether mines explode instead of being disabled.
 
-### Radius
-- Description:  
-  Radius (meters) around the vehicle where mines will be affected.
-- Accepts:  
-  `Float`
-- Default:  
-  `10`
+**Implementation note:** The editor exposes `Radius`, but the callback reads
+`Distance`. Changing Radius may not change the runtime detection distance,
+which falls back to 10 m.
 
----
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Explode On Jam
-- Description:  
-  Causes mines to explode when in range of the vehicle instead of becoming disabled.
-- Default:  
-  `False`
+## Editor attributes
 
-## Object Synchronization
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Radius | Radius aroiund the vehicle that the jamming occurs. | `10` |
+| Explode On Jam | Detonates mines instead of jamming them. | `false` |
 
-### Accepted Objects
-- Trigger *(Optional)*
-- Vehicle(s)
+## Module properties
 
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/VehicleMineJammer-Sync.png)
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-## Trigger Effects
-
-### Activated
-- Activation of the synced trigger activates the mine jamming abilities of the synced vehicles.
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

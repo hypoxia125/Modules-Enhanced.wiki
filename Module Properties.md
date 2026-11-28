@@ -4,7 +4,7 @@
 ```
 0: Server Only
 1: Server + Client
-2: Server + Client Persistant (JIP)
+2: Server + Client Persistent (JIP)
 ```
 
 ## isTriggerActivated
@@ -17,8 +17,8 @@
 
 ## isDisposable
 ```
-0: Cannot be reactivated
-1: Can continually be deactivated and reactivated by a trigger
+0: Module remains after execution
+1: Module may be removed after execution
 ```
 
 ## canSetArea
@@ -33,9 +33,12 @@
 1: Shape of the area can be changed in 3DEN editor
 ```
 
-## AttibuteValues
+`isDisposable` does **not** by itself guarantee repeatable trigger behavior. Check
+the individual module implementation and its trigger handling.
+
+## AttributeValues
 #### Size3
-- a, b, c values corrisponding to the width, length, and height of the area
+- a, b, c values corresponding to the width, length, and height of the area
 
 > [!NOTE]
 > A `c` value of -1 will make the height infinite

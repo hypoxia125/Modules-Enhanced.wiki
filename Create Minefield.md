@@ -1,51 +1,27 @@
 # Create Minefield
 
-## Module Description
-Creates a minefield at the specified location. A preview is generated in 3DEN to represent the mine density. It *does not* indicate the exact placement of mines at mission start.
+**Editor class:** `MEH_ModuleCreateMinefield`
 
-## Module Properties
-See [[Module Properties]]
+Generates mines in the editor-defined area.
 
-```
-functionPriority = 1;
-isGlobal = 0;
-isTriggerActivated = 0;
-isDisposable = 0;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Resize its editor area to control the affected region. Set the area away from friendly spawns, mine class list, density, planting side and map-marking behavior.
 
-### Placed By
-- Description:  
-  The team that has ownership of the created mines.  
-- Default:  
-  `UNKNOWN`
+## Editor attributes
 
-### Mine Classes
-- Description:  
-  Array of mine class names evenly distributed throughout the minefield. Add additional classes of same time to increase weighted selection.  
-- Accepts:  
-  `CfgAmmo` mine classname
-- Default:  
-  `APERSMine`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Placed By | What side placed the mines. Options: 0 = OPFOR, 1 = BLUFOR, 2 = GUER, 3 = CIVILIAN, 4 = UNKNOWN. | `4 (UNKNOWN)` |
+| Mine Classes | Array of mine classnames.  Array of Strings | `['APERSMine']` |
+| Mine Density | Density of the mines. Mines / 100 meters^2 This can crash or cause extremely long wait times if you make it too large of an area with too large of a density! Consider yourself warned! | `10` |
+| Mark On Map For | What sides can see the minefield's area. Options: 0 = None, 1 = Allies, 2 = Everyone. | `0 (None)` |
 
-### Mine Density
-- Description:  
-  Density of the mines, measured in mines per 100 square meters.  
-- Default:  
-  `10`
+## Module properties
 
-### Mark On Map For
-- Description:  
-  The sides that can view the minefield area on the map.  
-- Default:  
-  `None`
+- `isGlobal = 0`
+- `isTriggerActivated = 0`
+- `isDisposable = 0`
+- `is3DEN = 1`
 
-## Object Synchronization
-
-### Accepted Objects
-- None
-
-## Trigger Effects
-- Not compatible with triggers.
+See [[Module Properties]] for the meaning of these config flags.

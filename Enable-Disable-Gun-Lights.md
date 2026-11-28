@@ -1,50 +1,28 @@
-# Enable/Disable Gun Lights
+# Enable-Disable-Gun-Lights
 
-## Module Description
-Changes the flashlight On/Off state of the unit's group. Affects player units as well.
+**Editor class:** `MEH_ModuleEnableDisableGunLights`
 
-## Module Properties
-See [[Module Properties]]
+Sets the flashlight state of synchronized infantry.
 
-```
-isGlobal = 0;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync to `CAManBase` units. Choose on/off state and whether to add a missing flashlight attachment.
 
-### State
-- Description:  
-  The state of the gun lights. Auto allows the AI to decide for themselves (default behaviour).
-- Default:  
-  `Auto`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Add Attachment
-- Description:  
-  This will force removal of the primary weapon's pointer device and add the provided attachment in `Force Add Flashlight`.
-- Default:  
-  `False`
+## Editor attributes
 
-### Force Add Flashlight
-- Description:  
-  `CfgWeapons` classname of the flashlight to add.
-- Default:  
-  `acc_flashlight`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| State | State of the gun lights. Options: 0 = Auto, 1 = Always On, 2 = Always Off. | `0 (Auto)` |
+| Add Attachment | Will force remove primary weapon pointer device and add the provided attachment below. | `false` |
+| Force Add Flashlight | The CfgWeapons class flashlight to add. | `acc_flashlight` |
 
-## Object Synchronization
+## Module properties
 
-### Accepted Objects
-- Trigger *(Optional)*
-- Unit(s)
+- `isGlobal = 0`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EnableDisableGunLights-Sync.png)
-
-## Trigger Effects
-
-### Activated
-- Activation of the synced trigger will activate the module causing all of the group's lights to change state.
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

@@ -1,95 +1,35 @@
-# Effect - Fire
+# Fire
 
-## Module Description
-An updated version of Bohemia's "Fire" module. This version supports 3DEN editor previews, allowing creators to view particles in real-time. Deleting the module object mid-mission destroys the emitter.
+**Editor class:** `MEH_ModuleEffectFire`
 
-## Module Properties
-See [[Module Properties]]
+Creates a local fire particle and light effect.
 
-```
-isGlobal = 2;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Place at the effect location; adjust color, size, density and damage. A synchronized trigger can defer activation.
 
-### Color R|G|B
-- Description:  
-  The RGB color values for the fire particles.  
-  <em>Note: This is based on a default fire orange color. There is not much blue in that color, so having a pure blue channel will probably not give you a blue color.</em>
-- Default:  
-  `0.5`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
-### Fire Damage
-- Description:  
-  Damage applied when a unit is standing in fire.  
-  - Core Intensity: `0.6 * Value`  
-  - Core Distance: `0.25 * Value`  
-  - Damage Time: `0.1`  
-- Accepts:  
-  `Float`
-- Default:  
-  `1`
+## Editor attributes
 
-### Effect Size
-- Description:  
-  Size of the emitter over its lifetime.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Color - Red | Value: 0-1 | `0.5` |
+| Color - Green | Value: 0-1 | `0.5` |
+| Color - Blue | Value: 0-1 | `0.5` |
+| Fire Damage | Core Intensity: 0.6*Value Core Distance: 0.25*Value Damage Time: 0.1  Number >= 0 | `1` |
+| Effect Size | Size of the emitter over its lifetime.  Number > 0 | `1` |
+| Particle Density | How fast new particles are created.  Number > 0 | `25` |
+| Particle Time | The time each particle lasts.  Number > 0 | `0.6` |
+| Particle Size | The size of each particle created.  Number > 0 | `1` |
+| Particle Speed | The speed of a particles rise.  Number >= 0 | `1` |
+| Particle Orientation | Direction of the particle.  Number | `0` |
 
-### Particle Density
-- Description:  
-  Controls how quickly new particles are created.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `25`
+## Module properties
 
-### Particle Time
-- Description:  
-  The duration each particle lasts.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `0.6`
+- `isGlobal = 2`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-### Particle Size
-- Description:  
-  The size of each particle created.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
-
-### Particle Speed
-- Description:  
-  The speed at which particles rise.  
-- Accepts:  
-  `Float`  
-- Default:  
-  `1`
-
-### Particle Orientation
-- Description:  
-  The direction of particle orientation.  
-- Default:  
-  `0`
-
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*  
-
-![Sync Example](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/EffectFire-Sync.png)
-
-## Trigger Effects
-
-### Activation
-- Activating the trigger creates the fire emitter.
-
-### Deactivation
-- None
+See [[Module Properties]] for the meaning of these config flags.

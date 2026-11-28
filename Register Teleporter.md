@@ -1,67 +1,29 @@
 # Register Teleporter
 
-## Module Description
-Registers the synchronized object to the teleporter pool. Activates the teleporter system if it has not been activated yet.
+**Editor class:** `MEH_ModuleRegisterTeleporter`
 
-## Module Properties
-See [[Module Properties]]
+Registers an object as a teleporter endpoint for a selected side.
 
-```
-isGlobal = 2;
-isTriggerActivated = 1;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Sync exactly one non-infantry object to each module (or let the module create a flag). Place at least two endpoints and choose names, side, direction and travel time.
 
-### Name
-- Description:  
-  Display name of the teleporter in the teleporter menu. If a duplicate is found, it will adjust the name, adding a suffix number. If no name is provided, the grid of the object will be used instead.
-- Accepts:  
-  `String`
-- Default:  
-  `nil`
+If no trigger is synchronized, trigger-capable modules generally initialize immediately; when linked, activation is controlled by the trigger.
 
----
+## Editor attributes
 
-### Side
-- Description:  
-  Side that the teleporter will be registered to.
-- Default:  
-  `BLUFOR`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Name | Name | `` |
+| Side | What side can access this teleporter? Options: 0 = Opfor, 1 = Blufor, 2 = Independent, 3 = Civilian. | `1 (Blufor)` |
+| Bi-Directional | Can the teleporter be traveled through a second time? | `true` |
+| Travel Time | Time in seconds of how long it takes to reach this destination. -1 to calculate based on distance Number >= 0 | `-1` |
 
----
+## Module properties
 
-### Bi-Directional
-- Description:  
-  Determines if the teleporter can be traveled back through. if uni-directional, then you cannot enter the teleporter menu from the object once traveled.
-- Default:  
-  `True`
+- `isGlobal = 2`
+- `isTriggerActivated = 1`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
----
-
-### Travel Time
-- Description:  
-  The travel time it takes for the player to reach the destination. A `-1` value will calculate the travel time based on distance.
-- Accepts:  
-  `Float`
-- Default:  
-  `-1`
-
-## Object Synchronization
-
-### Accepted Objects
-- Trigger *(Optional)*
-- Static Object
-- Vehicle
-
-![](https://github.com/hypoxia125/Modules-Enhanced/wiki/img/RegisterTeleporter-Sync.png)
-
-## Trigger Effects
-
-### Activated
-- Activating the synced trigger will register the object to the teleport system, allowing it to be traveled to.
-
-### Deactivated
-- None
+See [[Module Properties]] for the meaning of these config flags.

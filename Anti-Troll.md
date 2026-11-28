@@ -1,65 +1,28 @@
 # Anti-Troll
 
-## Module Description
+**Editor class:** `MEH_ModuleAntiTroll`
 
-Enables teamkill/teamdamage punishment.
+Applies configurable penalties for friendly fire and team kills.
 
-## Module Properties
-See [[Module Properties]]
-```
-isGlobal = 0;
-isTriggerActivated = 0;
-isDisposable = 1;
-is3DEN = 1;
-```
+## Setup
 
-## Module Arguments
+Choose the affected side, damage/kill thresholds and punishments. Synchronize particular soldiers only when you want to limit who is affected.
 
-### Affected Side
-- Description:  
-  Sets the following fules for the selected side.
-- Default:  
-  `BLUFOR`
+## Editor attributes
 
-### Teamkill Threshold
-- Description:  
-  Number of teamkills needed for punishment.
-- Accepts:  
-  `Integer`
-- Default:  
-  `1`
+| Editor attribute | Purpose | Default |
+| --- | --- | --- |
+| Affected Side | Sets the following rules for the selected side. Options: 1 = BLUFOR, 0 = OPFOR, 2 = Independent, 3 = Civilian, 4 = All Sides, 5 = Synced Sides. | `1 (BLUFOR)` |
+| Teamkill Threshold | Number of friendly kills needed to trigger punishment. | `1` |
+| Teamkill Punish Type | Type of punishment for teamkillers Options: -1 = None, 0 = Suicide, 2 = Lightning Bolt, 3 = Throw, 4 = Launch. | `0 (Suicide)` |
+| Team Damage Threshold | Number of team hits for punishment. | `10` |
+| Team Damage Punish Type | Type of punishment for team damage Options: -1 = None, 0 = Suicide, 2 = Lightning Bolt, 3 = Throw, 4 = Launch. | `0 (Suicide)` |
 
-### Teamkill Punish Type
-- Description:  
-  Type of punishment for teamkillers
-  - Suicide - Kills the instigator
-  - Lightning Bolt - Kills the instigator with a strike from the heavens.
-  - Throw - Launches the instigator towards the facing direction. Most likely will kill them when they land.
-  - Launch - Straps the instigator to a missile and launches them into the air, exploding into an incredible sight.
-- Default:  
-  `Suicide`
+## Module properties
 
-### Team Damage Threshold
-- Description:  
-  Number of team hits needed for punishment.
-- Accepts:  
-  `Integer`
-- Default:  
-  `10`
-### Team Damage Punish Type
-- Description:  
-  Type of punishment for teamkillers
-  - Suicide - Kills the instigator
-  - Lightning Bolt - Kills the instigator with a strike from the heavens.
-  - Throw - Launches the instigator towards the facing direction. Most likely will kill them when they land.
-  - Launch - Straps the instigator to a missile and launches them into the air, exploding into an incredible sight.
-- Default:  
-  `Suicide`
+- `isGlobal = 0`
+- `isTriggerActivated = 0`
+- `isDisposable = 1`
+- `is3DEN = 1`
 
-## Object Synchronization
-
-### Accepted Objects
-- Vehicle(s)
-
-## Trigger Effects
-- Not compatible with triggers.
+See [[Module Properties]] for the meaning of these config flags.
